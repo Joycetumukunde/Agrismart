@@ -1,0 +1,2001 @@
+district,soil_type,crop_type,season,land_size_ha,rainfall_level,fertilizer_type,fertilizer_qty_kg_ha,seed_variety,pesticide_needed,pesticide_type
+Nyagatare,Sandy,Coffee,Season B,4.75,Low,NPK,198.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season C,0.86,Low,NPK,179.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,1.09,Low,NPK,175.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,2.52,Low,NPK,170.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,2.1,Low,NPK,152.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,4.1,Low,NPK,166.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,2.58,Low,NPK,161.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,4.63,Low,NPK,188.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,0.62,Low,NPK,166.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season C,1.22,Low,NPK,152.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,0.39,Low,NPK,183.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,1.35,Low,NPK,188.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,4.0,Low,NPK,197.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,2.92,Low,NPK,193.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,2.05,Low,NPK,164.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season C,2.43,Low,NPK,188.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,2.07,Low,NPK,219.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,2.66,Low,NPK,184.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,0.73,Low,NPK,163.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season C,3.42,Low,NPK,171.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,4.7,Low,NPK,182.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,3.59,Low,NPK,206.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,1.94,Low,NPK,159.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,0.61,Low,NPK,172.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,1.47,Low,NPK,156.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season C,0.61,Low,NPK,192.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,0.76,Low,NPK,196.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season C,2.83,Low,NPK,194.0,Jackson,0,None
+Bugesera,Sandy,Coffee,Season B,4.75,Low,NPK,162.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,0.67,Low,NPK,173.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,2.22,Low,NPK,180.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season C,4.85,Low,NPK,160.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season C,1.1,Low,NPK,171.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,4.25,Low,NPK,199.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,0.42,Low,NPK,182.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season C,2.97,Low,NPK,174.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,4.56,Low,NPK,196.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,1.31,Low,NPK,130.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,2.76,Low,NPK,149.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,4.81,Low,NPK,166.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,1.94,Low,NPK,149.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,2.82,Low,NPK,199.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,3.04,Low,NPK,201.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season C,3.5,Low,NPK,148.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season C,3.26,Low,NPK,199.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,4.11,Low,NPK,179.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,1.36,Low,NPK,175.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,0.55,Low,NPK,178.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,4.23,Low,NPK,180.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,1.58,Low,NPK,190.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,1.16,Low,NPK,167.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season C,4.78,Low,NPK,178.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season C,2.62,Low,NPK,186.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,2.74,Low,NPK,159.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,1.57,Low,NPK,160.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,2.42,Low,NPK,152.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,4.23,Low,NPK,158.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season C,0.98,Low,NPK,152.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,3.29,Low,NPK,190.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,4.46,Low,NPK,205.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,3.14,Low,NPK,187.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,0.4,Low,NPK,186.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,3.25,Low,NPK,130.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season C,3.61,Low,NPK,175.0,Jackson,0,None
+Bugesera,Sandy,Coffee,Season B,3.42,Low,NPK,166.0,Jackson,0,None
+Bugesera,Sandy,Coffee,Season C,0.22,Low,NPK,190.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,2.13,Low,NPK,156.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,4.19,Low,NPK,185.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,4.04,Low,NPK,144.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season C,4.38,Low,NPK,164.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,0.26,Low,NPK,172.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season C,1.12,Low,NPK,157.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season C,2.16,Low,NPK,158.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,1.04,Low,NPK,150.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,3.0,Low,NPK,134.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,2.46,Low,NPK,162.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,3.15,Low,NPK,170.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,1.69,Low,NPK,138.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season C,1.67,Low,NPK,179.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,4.75,Low,NPK,175.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season C,0.38,Low,NPK,212.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season C,4.54,Low,NPK,172.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season C,5.0,Low,NPK,160.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,3.88,Low,NPK,188.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,1.02,Low,NPK,160.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,4.39,Low,NPK,147.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,2.08,Low,NPK,151.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,2.1,Low,NPK,163.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,4.28,Low,NPK,160.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,2.03,Low,NPK,193.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,2.48,Low,NPK,152.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season C,4.64,Low,NPK,145.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,0.91,Low,NPK,173.0,Jackson,0,None
+Bugesera,Sandy,Coffee,Season B,4.57,Low,NPK,137.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,3.32,Low,NPK,170.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,0.79,Low,NPK,155.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season A,4.74,Low,NPK,197.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season C,0.88,Low,NPK,145.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,2.3,Low,NPK,144.0,Jackson,0,None
+Nyagatare,Sandy,Coffee,Season B,4.43,Low,NPK,184.0,Jackson,0,None
+Bugesera,Sandy,Rice,Season B,2.89,Low,Urea,62.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season A,2.85,Low,Urea,57.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season B,1.57,Low,Urea,85.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season C,0.31,Low,Urea,94.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season A,4.03,Low,Urea,77.0,WAT311,0,None
+Nyagatare,Sandy,Rice,Season A,0.96,Low,Urea,95.0,WAT311,1,Cypermethrin
+Kirehe,Sandy,Rice,Season C,1.86,Low,Urea,79.0,WAT311,1,Cypermethrin
+Kirehe,Sandy,Rice,Season C,2.64,Low,Urea,47.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season C,2.71,Low,Urea,55.0,WAT311,0,None
+Nyagatare,Sandy,Rice,Season B,2.58,Low,Urea,80.0,WAT311,1,Cypermethrin
+Kirehe,Sandy,Rice,Season C,4.75,Low,Urea,51.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season C,3.41,Low,Urea,56.0,WAT311,1,Cypermethrin
+Kirehe,Sandy,Rice,Season C,2.61,Low,Urea,63.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season B,2.04,Low,Urea,52.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season A,4.63,Low,Urea,50.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season B,0.25,Low,Urea,92.0,WAT311,1,Cypermethrin
+Bugesera,Sandy,Rice,Season C,0.31,Low,Urea,75.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season C,2.36,Low,Urea,74.0,WAT311,1,Cypermethrin
+Kirehe,Sandy,Rice,Season A,2.38,Low,Urea,89.0,WAT311,0,None
+Kirehe,Sandy,Rice,Season C,0.18,Low,Urea,77.0,WAT311,1,Cypermethrin
+Bugesera,Sandy,Rice,Season C,0.18,Low,Urea,64.0,WAT311,1,Cypermethrin
+Kirehe,Sandy,Rice,Season B,0.56,Low,Urea,81.0,WAT311,1,Cypermethrin
+Bugesera,Sandy,Rice,Season B,1.35,Low,Urea,79.0,WAT311,1,Cypermethrin
+Bugesera,Sandy,Rice,Season C,4.85,Low,Urea,72.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season C,0.7,Low,NPK,49.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season C,3.59,Low,Urea,80.0,WAT311,0,None
+Nyagatare,Sandy,Rice,Season A,3.89,Low,Urea,41.0,WAT311,0,None
+Nyagatare,Sandy,Rice,Season A,0.21,Low,Urea,43.0,WAT311,0,None
+Bugesera,Sandy,Rice,Season A,4.34,Low,Urea,86.0,WAT311,0,None
+Bugesera,Sandy,Rice,Season B,1.8,Low,Urea,63.0,WAT311,1,Cypermethrin
+Kirehe,Sandy,Rice,Season C,1.34,Low,Urea,72.0,WAT311,1,Cypermethrin
+Bugesera,Sandy,Rice,Season A,3.8,Low,Urea,72.0,WAT311,0,None
+Nyagatare,Sandy,Rice,Season B,3.63,Low,Urea,78.0,WAT311,0,None
+Kicukiro,Loam,Rice,Season C,0.55,Low,NPK,44.0,WAT311,0,None
+Nyagatare,Sandy,Rice,Season A,1.57,Low,Urea,51.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season A,1.41,Low,Urea,44.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season C,4.82,Low,NPK,45.0,WAT311,1,Cypermethrin
+Kirehe,Sandy,Rice,Season C,2.7,Low,Urea,66.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season A,3.74,Low,Urea,95.0,WAT311,1,Cypermethrin
+Kirehe,Sandy,Rice,Season C,4.98,Low,Urea,93.0,WAT311,1,Cypermethrin
+Bugesera,Sandy,Rice,Season B,2.58,Low,Urea,101.0,WAT311,1,Cypermethrin
+Kirehe,Sandy,Rice,Season B,2.02,Low,Urea,88.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season B,0.62,Low,Urea,64.0,WAT311,1,Cypermethrin
+Bugesera,Sandy,Rice,Season A,4.77,Low,Urea,77.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season A,2.41,Low,Urea,54.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season C,1.64,Low,Urea,75.0,WAT311,1,Cypermethrin
+Kirehe,Sandy,Rice,Season A,3.68,Low,Urea,69.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season B,0.45,Low,Urea,89.0,WAT311,0,None
+Nyagatare,Sandy,Rice,Season C,1.87,Low,Urea,76.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season C,2.11,Low,Urea,50.0,WAT311,1,Cypermethrin
+Kirehe,Sandy,Rice,Season B,4.5,Low,Urea,107.0,WAT311,1,Cypermethrin
+Bugesera,Sandy,Rice,Season C,1.13,Low,Urea,70.0,WAT311,0,None
+Nyagatare,Sandy,Rice,Season A,2.17,Low,Urea,47.0,WAT311,0,None
+Kirehe,Sandy,Rice,Season A,2.69,Low,Urea,80.0,WAT311,1,Cypermethrin
+Kirehe,Sandy,Rice,Season A,0.66,Low,Urea,49.0,WAT311,1,Cypermethrin
+Bugesera,Sandy,Rice,Season C,3.27,Low,Urea,89.0,WAT311,0,None
+Nyagatare,Sandy,Rice,Season C,3.64,Low,Urea,73.0,WAT311,1,Cypermethrin
+Bugesera,Sandy,Rice,Season A,4.52,Low,Urea,68.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season A,3.9,Low,Urea,81.0,WAT311,1,Cypermethrin
+Bugesera,Sandy,Rice,Season C,4.75,Low,NPK,45.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season C,0.89,Low,Urea,90.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season C,3.34,Low,Urea,56.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season C,3.86,Low,Urea,50.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season A,1.1,Low,Urea,95.0,WAT311,0,None
+Kirehe,Sandy,Rice,Season C,3.39,Low,Urea,72.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season C,4.33,Low,NPK,58.0,WAT311,1,Cypermethrin
+Kirehe,Sandy,Rice,Season A,0.89,Low,NPK,44.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season C,2.14,Low,Urea,61.0,WAT311,1,Cypermethrin
+Kirehe,Sandy,Rice,Season C,0.97,Low,Urea,82.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season B,3.35,Low,Urea,53.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season C,1.69,Low,Urea,86.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season B,1.71,Low,Urea,89.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season C,1.2,Low,Urea,80.0,WAT311,0,None
+Nyagatare,Sandy,Rice,Season C,0.52,Low,Urea,75.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season C,4.72,Low,Urea,73.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season B,3.01,Low,Urea,61.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season C,4.89,Low,Urea,81.0,WAT311,1,Cypermethrin
+Kirehe,Sandy,Rice,Season C,1.69,Low,Urea,96.0,WAT311,0,None
+Nyagatare,Sandy,Rice,Season A,2.89,Low,Urea,91.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season C,0.54,Low,Urea,78.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season B,3.46,Low,Urea,76.0,WAT311,1,Cypermethrin
+Bugesera,Sandy,Rice,Season B,0.85,Low,Urea,85.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season A,3.15,Low,Urea,84.0,WAT311,0,None
+Nyagatare,Sandy,Rice,Season C,4.19,Low,Urea,91.0,WAT311,1,Cypermethrin
+Kirehe,Sandy,Rice,Season B,1.58,Low,Urea,80.0,WAT311,1,Cypermethrin
+Bugesera,Sandy,Rice,Season A,4.12,Low,Urea,82.0,WAT311,1,Cypermethrin
+Kirehe,Sandy,Rice,Season B,4.52,Low,Urea,74.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season C,1.35,Low,Urea,56.0,WAT311,0,None
+Kirehe,Sandy,Rice,Season B,0.79,Low,Urea,61.0,WAT311,1,Cypermethrin
+Bugesera,Sandy,Rice,Season B,1.45,Low,Urea,51.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season A,1.32,Low,Urea,50.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season A,2.19,Low,Urea,63.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season C,0.42,Low,Urea,74.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season B,2.52,Low,Urea,83.0,WAT311,1,Cypermethrin
+Bugesera,Sandy,Rice,Season C,2.18,Low,Urea,91.0,WAT311,1,Cypermethrin
+Nyagatare,Sandy,Rice,Season C,0.15,Low,Urea,59.0,WAT311,1,Cypermethrin
+Bugesera,Sandy,Rice,Season B,1.56,Low,Urea,55.0,WAT311,1,Cypermethrin
+Kirehe,Sandy,Rice,Season A,3.18,Low,Urea,84.0,WAT311,0,None
+Nyagatare,Sandy,Rice,Season C,2.36,Low,Urea,86.0,WAT311,1,Cypermethrin
+Kirehe,Sandy,Rice,Season B,2.37,Low,Urea,102.0,WAT311,1,Cypermethrin
+Rulindo,Clay,Irish Potato,Season C,2.56,Medium,Urea,114.0,Cruza,0,None
+Gicumbi,Clay,Irish Potato,Season A,0.94,Medium,Urea,111.0,Cruza,1,Mancozeb
+Nyamasheke,Clay,Irish Potato,Season C,1.22,High,Urea,80.0,Cruza,1,Mancozeb
+Nyabihu,Volcanic,Irish Potato,Season A,1.82,High,Urea,74.0,Kinigi,0,None
+Musanze,Volcanic,Irish Potato,Season B,1.8,High,Urea,118.0,Kinigi,0,None
+Ngororero,Clay,Irish Potato,Season B,2.81,Medium,Urea,110.0,Cruza,1,Mancozeb
+Nyamasheke,Clay,Irish Potato,Season A,2.94,High,Urea,94.0,Cruza,0,None
+Nyabihu,Volcanic,Irish Potato,Season C,1.71,High,Urea,96.0,Kinigi,1,Mancozeb
+Rubavu,Volcanic,Irish Potato,Season A,1.89,High,Urea,123.0,Kinigi,0,None
+Gicumbi,Clay,Irish Potato,Season C,4.49,High,Urea,76.0,Cruza,1,Mancozeb
+Gicumbi,Clay,Irish Potato,Season C,4.12,High,Urea,88.0,Cruza,1,Mancozeb
+Rubavu,Volcanic,Irish Potato,Season C,2.25,High,Urea,100.0,Kinigi,1,Mancozeb
+Muhanga,Loam,Irish Potato,Season C,1.12,Medium,Urea,103.0,Cruza,1,Mancozeb
+Nyamasheke,Clay,Irish Potato,Season A,4.67,High,Urea,82.0,Cruza,1,Mancozeb
+Rubavu,Volcanic,Irish Potato,Season C,3.82,High,Urea,108.0,Kinigi,1,Mancozeb
+Gicumbi,Clay,Irish Potato,Season C,0.66,Medium,Urea,118.0,Cruza,0,None
+Musanze,Volcanic,Irish Potato,Season A,2.24,High,Urea,122.0,Kinigi,0,None
+Rubavu,Volcanic,Irish Potato,Season C,3.85,High,Urea,116.0,Kinigi,0,None
+Musanze,Volcanic,Irish Potato,Season B,1.3,High,Urea,98.0,Kinigi,1,Mancozeb
+Burera,Volcanic,Irish Potato,Season B,3.21,High,Urea,78.0,Kinigi,0,None
+Nyaruguru,Clay,Irish Potato,Season B,0.36,Medium,Urea,120.0,Cruza,1,Mancozeb
+Nyamagabe,Clay,Irish Potato,Season B,2.26,High,Urea,86.0,Cruza,1,Mancozeb
+Rulindo,Clay,Irish Potato,Season B,4.53,Medium,Urea,87.0,Cruza,0,None
+Burera,Volcanic,Irish Potato,Season B,2.81,High,Urea,140.0,Kinigi,0,None
+Nyamasheke,Clay,Irish Potato,Season C,4.28,High,Urea,102.0,Cruza,0,None
+Nyamasheke,Clay,Irish Potato,Season A,0.15,High,Urea,102.0,Cruza,1,Mancozeb
+Nyamasheke,Clay,Irish Potato,Season A,1.61,High,Urea,98.0,Cruza,1,Mancozeb
+Rulindo,Clay,Irish Potato,Season B,2.22,Medium,Urea,85.0,Cruza,0,None
+Karongi,Clay,Irish Potato,Season B,3.65,High,Urea,98.0,Cruza,0,None
+Musanze,Volcanic,Irish Potato,Season C,0.21,High,Urea,79.0,Kinigi,0,None
+Nyamasheke,Clay,Irish Potato,Season B,4.73,High,Urea,132.0,Cruza,1,Mancozeb
+Rubavu,Volcanic,Irish Potato,Season B,0.43,High,Urea,108.0,Kinigi,0,None
+Gakenke,Volcanic,Irish Potato,Season C,1.56,High,Urea,95.0,Kinigi,0,None
+Nyamagabe,Clay,Irish Potato,Season C,4.73,High,Urea,84.0,Cruza,1,Mancozeb
+Nyaruguru,Clay,Irish Potato,Season A,3.36,High,Urea,90.0,Cruza,0,None
+Gakenke,Volcanic,Irish Potato,Season C,1.85,High,Urea,121.0,Kinigi,0,None
+Musanze,Volcanic,Irish Potato,Season A,3.88,High,Urea,82.0,Kinigi,1,Mancozeb
+Rulindo,Clay,Irish Potato,Season C,1.24,Medium,Urea,108.0,Cruza,0,None
+Nyamasheke,Clay,Irish Potato,Season A,3.56,High,Urea,115.0,Cruza,0,None
+Rubavu,Volcanic,Irish Potato,Season C,2.27,High,Urea,97.0,Kinigi,0,None
+Burera,Volcanic,Irish Potato,Season C,3.85,High,Urea,106.0,Kinigi,0,None
+Muhanga,Loam,Irish Potato,Season B,0.24,Medium,Urea,88.0,Cruza,0,None
+Nyamasheke,Clay,Irish Potato,Season C,1.38,High,Urea,98.0,Cruza,1,Mancozeb
+Gakenke,Volcanic,Irish Potato,Season A,1.77,High,Urea,126.0,Kinigi,0,None
+Musanze,Volcanic,Irish Potato,Season B,2.37,High,Urea,93.0,Kinigi,0,None
+Nyamasheke,Clay,Irish Potato,Season B,4.31,High,Urea,140.0,Cruza,0,None
+Rutsiro,Clay,Irish Potato,Season C,4.59,High,Urea,82.0,Cruza,0,None
+Nyabihu,Volcanic,Irish Potato,Season B,0.93,High,Urea,118.0,Kinigi,1,Mancozeb
+Musanze,Volcanic,Irish Potato,Season C,1.88,High,Urea,119.0,Kinigi,1,Mancozeb
+Rubavu,Volcanic,Irish Potato,Season C,2.25,High,Urea,122.0,Kinigi,0,None
+Nyabihu,Volcanic,Irish Potato,Season A,0.97,High,Urea,86.0,Kinigi,1,Mancozeb
+Burera,Volcanic,Irish Potato,Season A,1.01,High,Urea,136.0,Kinigi,0,None
+Rubavu,Volcanic,Irish Potato,Season C,3.03,High,Urea,114.0,Kinigi,1,Mancozeb
+Burera,Volcanic,Irish Potato,Season C,0.64,High,Urea,109.0,Kinigi,0,None
+Nyamasheke,Clay,Irish Potato,Season C,4.84,High,Urea,100.0,Cruza,1,Mancozeb
+Musanze,Volcanic,Irish Potato,Season B,3.87,High,Urea,78.0,Kinigi,1,Mancozeb
+Musanze,Volcanic,Irish Potato,Season C,1.04,High,Urea,94.0,Kinigi,0,None
+Nyamasheke,Clay,Irish Potato,Season C,1.3,High,Urea,154.0,Cruza,1,Mancozeb
+Musanze,Volcanic,Irish Potato,Season A,2.83,High,Urea,84.0,Kinigi,0,None
+Karongi,Clay,Irish Potato,Season A,1.81,Medium,Urea,111.0,Cruza,1,Mancozeb
+Gicumbi,Clay,Irish Potato,Season B,2.93,High,Urea,107.0,Cruza,0,None
+Burera,Volcanic,Irish Potato,Season A,2.22,High,Urea,98.0,Kinigi,1,Mancozeb
+Nyamagabe,Clay,Irish Potato,Season A,1.03,High,Urea,121.0,Cruza,1,Mancozeb
+Rusizi,Loam,Irish Potato,Season B,1.08,High,Urea,127.0,Cruza,1,Mancozeb
+Rubavu,Volcanic,Irish Potato,Season A,1.96,High,Urea,106.0,Kinigi,0,None
+Nyamasheke,Clay,Irish Potato,Season B,3.47,High,Urea,82.0,Cruza,1,Mancozeb
+Nyabihu,Volcanic,Irish Potato,Season A,0.32,High,Urea,95.0,Kinigi,1,Mancozeb
+Rusizi,Loam,Irish Potato,Season C,4.91,High,Urea,122.0,Cruza,1,Mancozeb
+Musanze,Volcanic,Irish Potato,Season A,0.93,High,Urea,108.0,Kinigi,0,None
+Burera,Volcanic,Irish Potato,Season C,4.95,High,Urea,90.0,Kinigi,1,Mancozeb
+Nyamagabe,Clay,Irish Potato,Season C,1.34,High,Urea,82.0,Cruza,1,Mancozeb
+Nyabihu,Volcanic,Irish Potato,Season C,1.42,High,Urea,94.0,Kinigi,0,None
+Nyamasheke,Clay,Irish Potato,Season A,2.77,High,Urea,132.0,Cruza,0,None
+Muhanga,Loam,Irish Potato,Season A,4.86,Medium,Urea,91.0,Cruza,0,None
+Gicumbi,Clay,Irish Potato,Season B,4.19,High,Urea,74.0,Cruza,0,None
+Rubavu,Volcanic,Irish Potato,Season C,2.99,High,Urea,88.0,Kinigi,0,None
+Musanze,Volcanic,Irish Potato,Season B,4.46,High,Urea,118.0,Kinigi,0,None
+Nyamasheke,Clay,Irish Potato,Season A,2.05,High,Urea,124.0,Cruza,0,None
+Rulindo,Clay,Irish Potato,Season B,3.98,Medium,Urea,83.0,Cruza,0,None
+Nyamasheke,Clay,Irish Potato,Season B,0.58,High,Urea,114.0,Cruza,1,Mancozeb
+Gakenke,Volcanic,Irish Potato,Season C,4.64,Medium,Urea,109.0,Kinigi,0,None
+Gakenke,Volcanic,Irish Potato,Season C,3.01,High,Urea,104.0,Kinigi,0,None
+Burera,Volcanic,Irish Potato,Season A,1.41,High,Urea,103.0,Kinigi,0,None
+Nyamagabe,Clay,Irish Potato,Season A,1.37,High,Urea,95.0,Cruza,1,Mancozeb
+Karongi,Clay,Irish Potato,Season B,4.17,Medium,Urea,103.0,Cruza,1,Mancozeb
+Nyamasheke,Clay,Irish Potato,Season A,2.99,High,Urea,80.0,Cruza,0,None
+Rubavu,Volcanic,Irish Potato,Season C,0.14,High,Urea,79.0,Kinigi,1,Mancozeb
+Rubavu,Volcanic,Irish Potato,Season A,4.9,High,Urea,108.0,Kinigi,1,Mancozeb
+Rusizi,Loam,Irish Potato,Season A,3.21,High,Urea,84.0,Cruza,0,None
+Burera,Volcanic,Irish Potato,Season C,2.19,High,Urea,122.0,Kinigi,1,Mancozeb
+Nyamasheke,Clay,Irish Potato,Season B,3.95,High,Urea,107.0,Cruza,1,Mancozeb
+Rutsiro,Clay,Irish Potato,Season C,1.57,High,Urea,90.0,Cruza,1,Mancozeb
+Musanze,Volcanic,Irish Potato,Season A,2.47,High,Urea,90.0,Kinigi,1,Mancozeb
+Rulindo,Clay,Irish Potato,Season A,2.15,Medium,Urea,76.0,Cruza,1,Mancozeb
+Musanze,Volcanic,Irish Potato,Season C,4.32,High,Urea,107.0,Kinigi,0,None
+Rulindo,Clay,Irish Potato,Season C,0.22,Medium,Urea,125.0,Cruza,1,Mancozeb
+Gicumbi,Clay,Irish Potato,Season B,0.59,Medium,Urea,123.0,Cruza,1,Mancozeb
+Rulindo,Clay,Irish Potato,Season B,2.4,Medium,Urea,86.0,Cruza,1,Mancozeb
+Rubavu,Volcanic,Irish Potato,Season A,1.26,High,Urea,104.0,Kinigi,0,None
+Gicumbi,Clay,Irish Potato,Season A,2.02,Medium,Urea,97.0,Cruza,0,None
+Burera,Volcanic,Irish Potato,Season B,4.66,High,Urea,147.0,Kinigi,1,Mancozeb
+Nyabihu,Volcanic,Irish Potato,Season A,3.46,High,Urea,98.0,Kinigi,1,Mancozeb
+Nyabihu,Volcanic,Irish Potato,Season C,0.39,High,Urea,84.0,Kinigi,1,Mancozeb
+Musanze,Volcanic,Irish Potato,Season A,4.13,High,Urea,105.0,Kinigi,1,Mancozeb
+Rulindo,Clay,Irish Potato,Season B,1.0,Medium,Urea,136.0,Cruza,1,Mancozeb
+Gicumbi,Clay,Irish Potato,Season C,3.94,Medium,Urea,78.0,Cruza,1,Mancozeb
+Burera,Volcanic,Irish Potato,Season A,3.06,High,Urea,107.0,Kinigi,1,Mancozeb
+Musanze,Volcanic,Irish Potato,Season B,0.45,High,Urea,121.0,Kinigi,1,Mancozeb
+Gicumbi,Clay,Irish Potato,Season C,3.41,High,Urea,111.0,Cruza,0,None
+Karongi,Clay,Irish Potato,Season C,2.06,Medium,Urea,78.0,Cruza,1,Mancozeb
+Rulindo,Clay,Irish Potato,Season A,3.64,Medium,Urea,83.0,Cruza,1,Mancozeb
+Burera,Volcanic,Irish Potato,Season A,2.14,High,Urea,79.0,Kinigi,1,Mancozeb
+Rulindo,Clay,Irish Potato,Season B,1.8,Medium,Urea,104.0,Cruza,1,Mancozeb
+Rubavu,Volcanic,Irish Potato,Season C,2.05,High,Urea,83.0,Kinigi,1,Mancozeb
+Rubavu,Volcanic,Irish Potato,Season A,1.61,High,Urea,118.0,Kinigi,0,None
+Nyabihu,Volcanic,Irish Potato,Season C,1.69,High,Urea,125.0,Kinigi,1,Mancozeb
+Rutsiro,Clay,Irish Potato,Season C,2.76,High,Urea,121.0,Cruza,1,Mancozeb
+Musanze,Volcanic,Irish Potato,Season B,4.75,High,Urea,119.0,Kinigi,1,Mancozeb
+Nyamasheke,Clay,Irish Potato,Season C,1.74,High,Urea,111.0,Cruza,0,None
+Musanze,Volcanic,Irish Potato,Season C,0.12,High,Urea,86.0,Kinigi,0,None
+Rubavu,Volcanic,Irish Potato,Season B,4.29,High,Urea,83.0,Kinigi,1,Mancozeb
+Musanze,Volcanic,Irish Potato,Season B,3.18,High,Urea,127.0,Kinigi,0,None
+Nyamasheke,Clay,Irish Potato,Season C,4.04,High,Urea,84.0,Cruza,1,Mancozeb
+Burera,Volcanic,Irish Potato,Season A,4.29,High,Urea,108.0,Kinigi,1,Mancozeb
+Burera,Volcanic,Irish Potato,Season A,2.59,High,Urea,92.0,Kinigi,0,None
+Nyamasheke,Clay,Irish Potato,Season C,0.44,High,Urea,108.0,Cruza,1,Mancozeb
+Nyabihu,Volcanic,Irish Potato,Season B,1.75,High,Urea,82.0,Kinigi,1,Mancozeb
+Rutsiro,Clay,Irish Potato,Season C,4.82,High,Urea,93.0,Cruza,0,None
+Musanze,Volcanic,Irish Potato,Season A,4.86,High,Urea,96.0,Kinigi,0,None
+Gicumbi,Clay,Irish Potato,Season A,0.72,Medium,Urea,77.0,Cruza,0,None
+Nyamasheke,Clay,Irish Potato,Season C,4.27,High,Urea,97.0,Cruza,0,None
+Nyamagabe,Clay,Irish Potato,Season B,2.78,High,Urea,90.0,Cruza,1,Mancozeb
+Nyabihu,Volcanic,Irish Potato,Season C,4.18,High,Urea,95.0,Kinigi,0,None
+Rubavu,Volcanic,Irish Potato,Season B,0.46,High,Urea,96.0,Kinigi,1,Mancozeb
+Gicumbi,Clay,Irish Potato,Season B,3.1,High,Urea,100.0,Cruza,0,None
+Nyabihu,Volcanic,Irish Potato,Season B,4.34,High,Urea,96.0,Kinigi,0,None
+Nyamasheke,Clay,Irish Potato,Season C,0.98,High,Urea,84.0,Cruza,1,Mancozeb
+Gakenke,Volcanic,Irish Potato,Season A,2.37,High,Urea,105.0,Kinigi,0,None
+Gicumbi,Clay,Irish Potato,Season C,2.67,High,Urea,91.0,Cruza,1,Mancozeb
+Nyamasheke,Clay,Irish Potato,Season C,4.13,High,Urea,100.0,Cruza,0,None
+Nyamasheke,Clay,Irish Potato,Season C,1.74,High,Urea,90.0,Cruza,1,Mancozeb
+Nyamasheke,Clay,Irish Potato,Season A,4.36,High,Urea,94.0,Cruza,0,None
+Rubavu,Volcanic,Irish Potato,Season B,0.33,High,Urea,90.0,Kinigi,0,None
+Rulindo,Clay,Irish Potato,Season C,1.39,Medium,Urea,116.0,Cruza,0,None
+Musanze,Volcanic,Irish Potato,Season C,0.59,High,Urea,100.0,Kinigi,0,None
+Rusizi,Loam,Irish Potato,Season A,4.06,High,Urea,76.0,Cruza,1,Mancozeb
+Rutsiro,Clay,Irish Potato,Season A,0.53,High,Urea,106.0,Cruza,1,Mancozeb
+Gicumbi,Clay,Irish Potato,Season C,4.53,Medium,Urea,130.0,Cruza,0,None
+Gakenke,Volcanic,Irish Potato,Season B,3.27,Medium,Urea,92.0,Kinigi,1,Mancozeb
+Rulindo,Clay,Irish Potato,Season B,4.07,Medium,Urea,105.0,Cruza,0,None
+Karongi,Clay,Irish Potato,Season B,0.21,High,Urea,88.0,Cruza,1,Mancozeb
+Burera,Volcanic,Irish Potato,Season A,3.23,High,Urea,126.0,Kinigi,1,Mancozeb
+Musanze,Volcanic,Irish Potato,Season B,0.32,High,Urea,91.0,Kinigi,1,Mancozeb
+Karongi,Clay,Irish Potato,Season A,4.81,High,Urea,106.0,Cruza,1,Mancozeb
+Rulindo,Clay,Irish Potato,Season C,1.54,Medium,Urea,106.0,Cruza,1,Mancozeb
+Gicumbi,Clay,Irish Potato,Season C,2.62,Medium,Urea,112.0,Cruza,0,None
+Burera,Volcanic,Irish Potato,Season A,3.53,High,Urea,88.0,Kinigi,1,Mancozeb
+Gicumbi,Clay,Irish Potato,Season A,1.99,High,Urea,92.0,Cruza,0,None
+Musanze,Volcanic,Irish Potato,Season A,4.75,High,Urea,77.0,Kinigi,0,None
+Musanze,Volcanic,Irish Potato,Season B,3.55,High,Urea,78.0,Kinigi,0,None
+Nyamasheke,Clay,Irish Potato,Season C,3.22,High,Urea,112.0,Cruza,1,Mancozeb
+Gakenke,Volcanic,Irish Potato,Season C,0.26,Medium,Urea,77.0,Kinigi,1,Mancozeb
+Nyabihu,Volcanic,Irish Potato,Season B,4.29,High,Urea,80.0,Kinigi,1,Mancozeb
+Musanze,Volcanic,Irish Potato,Season B,4.85,High,Urea,77.0,Kinigi,0,None
+Gicumbi,Clay,Irish Potato,Season C,1.17,Medium,Urea,79.0,Cruza,0,None
+Nyabihu,Volcanic,Irish Potato,Season C,1.67,High,Urea,86.0,Kinigi,0,None
+Nyabihu,Volcanic,Irish Potato,Season B,3.53,High,Urea,105.0,Kinigi,1,Mancozeb
+Musanze,Volcanic,Irish Potato,Season A,1.44,High,Urea,108.0,Kinigi,0,None
+Gisagara,Clay,Irish Potato,Season C,3.05,Medium,Urea,103.0,Cruza,1,Mancozeb
+Gakenke,Volcanic,Irish Potato,Season B,3.83,High,Urea,105.0,Kinigi,1,Mancozeb
+Nyabihu,Volcanic,Irish Potato,Season B,1.48,High,Urea,130.0,Kinigi,0,None
+Nyamasheke,Clay,Irish Potato,Season C,3.53,High,Urea,73.0,Cruza,0,None
+Rulindo,Clay,Irish Potato,Season B,1.97,Medium,Urea,128.0,Cruza,1,Mancozeb
+Rubavu,Volcanic,Irish Potato,Season B,3.86,High,Urea,117.0,Kinigi,1,Mancozeb
+Karongi,Clay,Irish Potato,Season A,4.93,Medium,Urea,123.0,Cruza,0,None
+Rubavu,Volcanic,Irish Potato,Season B,2.57,High,Urea,88.0,Kinigi,0,None
+Gicumbi,Clay,Irish Potato,Season C,3.66,High,Urea,82.0,Cruza,0,None
+Gicumbi,Clay,Irish Potato,Season B,0.59,High,Urea,109.0,Cruza,0,None
+Rulindo,Clay,Irish Potato,Season C,2.68,Medium,Urea,109.0,Cruza,1,Mancozeb
+Gisagara,Clay,Irish Potato,Season B,4.09,Medium,Urea,91.0,Cruza,1,Mancozeb
+Musanze,Volcanic,Irish Potato,Season B,2.55,High,Urea,102.0,Kinigi,1,Mancozeb
+Nyamasheke,Clay,Irish Potato,Season A,4.46,High,Urea,126.0,Cruza,0,None
+Nyabihu,Volcanic,Irish Potato,Season B,0.37,High,Urea,109.0,Kinigi,0,None
+Rubavu,Volcanic,Irish Potato,Season C,1.92,High,Urea,127.0,Kinigi,1,Mancozeb
+Nyamasheke,Clay,Irish Potato,Season C,4.99,High,Urea,74.0,Cruza,1,Mancozeb
+Rusizi,Loam,Irish Potato,Season A,1.16,High,Urea,94.0,Cruza,0,None
+Rubavu,Volcanic,Irish Potato,Season B,2.91,High,Urea,78.0,Kinigi,1,Mancozeb
+Rulindo,Clay,Irish Potato,Season C,0.48,Medium,Urea,120.0,Cruza,0,None
+Nyabihu,Volcanic,Irish Potato,Season B,1.75,High,Urea,101.0,Kinigi,0,None
+Nyamasheke,Clay,Irish Potato,Season A,3.77,High,Urea,115.0,Cruza,1,Mancozeb
+Nyamasheke,Clay,Irish Potato,Season B,2.14,High,Urea,106.0,Cruza,0,None
+Rubavu,Volcanic,Irish Potato,Season C,3.12,High,Urea,90.0,Kinigi,1,Mancozeb
+Nyabihu,Volcanic,Irish Potato,Season A,0.49,High,Urea,79.0,Kinigi,1,Mancozeb
+Nyamasheke,Clay,Irish Potato,Season C,2.56,High,Urea,86.0,Cruza,0,None
+Gakenke,Volcanic,Irish Potato,Season A,4.74,High,Urea,111.0,Kinigi,0,None
+Nyamasheke,Clay,Irish Potato,Season A,0.68,High,Urea,104.0,Cruza,0,None
+Gakenke,Volcanic,Irish Potato,Season A,0.58,High,Urea,112.0,Kinigi,1,Mancozeb
+Rubavu,Volcanic,Irish Potato,Season B,1.47,High,Urea,85.0,Kinigi,0,None
+Burera,Volcanic,Irish Potato,Season A,3.88,High,Urea,104.0,Kinigi,1,Mancozeb
+Rubavu,Volcanic,Irish Potato,Season A,0.32,High,Urea,82.0,Kinigi,0,None
+Gicumbi,Clay,Wheat,Season C,4.64,Medium,Urea,40.0,Nyamurunga,0,None
+Burera,Volcanic,Wheat,Season C,4.85,High,Urea,40.0,Nyamurunga,0,None
+Ruhango,Loam,Wheat,Season A,0.75,Low,Urea,40.0,Nzeli,0,None
+Burera,Volcanic,Wheat,Season A,4.92,High,Urea,40.0,Nyamurunga,0,None
+Muhanga,Loam,Wheat,Season B,1.79,Medium,Urea,40.0,Nzeli,0,None
+Gakenke,Volcanic,Wheat,Season C,1.73,Medium,NPK,40.0,Nyamurunga,0,None
+Muhanga,Loam,Wheat,Season A,4.75,Medium,Urea,40.0,Nzeli,0,None
+Rusizi,Loam,Wheat,Season B,0.44,High,Urea,40.0,Nzeli,0,None
+Rubavu,Volcanic,Wheat,Season A,3.04,High,Urea,40.0,Nyamurunga,0,None
+Gakenke,Volcanic,Wheat,Season C,0.68,Medium,Urea,40.0,Nyamurunga,0,None
+Rulindo,Clay,Wheat,Season B,2.85,Medium,Urea,40.0,Nyamurunga,0,None
+Muhanga,Loam,Wheat,Season C,1.11,Low,Urea,40.0,Nzeli,0,None
+Rubavu,Volcanic,Wheat,Season A,3.3,High,Urea,40.0,Nyamurunga,0,None
+Kicukiro,Loam,Wheat,Season B,3.51,Low,Urea,40.0,Nzeli,0,None
+Gakenke,Volcanic,Wheat,Season A,3.86,High,Urea,40.0,Nyamurunga,0,None
+Rulindo,Clay,Wheat,Season B,3.79,Low,Urea,40.0,Nyamurunga,0,None
+Huye,Loam,Wheat,Season C,0.39,Medium,Urea,40.0,Nzeli,0,None
+Gicumbi,Clay,Wheat,Season B,4.87,Medium,Urea,40.0,Nyamurunga,0,None
+Rusizi,Loam,Wheat,Season A,1.04,High,Urea,40.0,Nzeli,0,None
+Gasabo,Loam,Wheat,Season C,2.85,Low,Urea,40.0,Nzeli,0,None
+Kicukiro,Loam,Wheat,Season A,0.61,Low,Urea,40.0,Nzeli,0,None
+Rulindo,Clay,Wheat,Season B,2.53,Low,Urea,40.0,Nyamurunga,0,None
+Rubavu,Volcanic,Wheat,Season C,1.6,High,Urea,40.0,Nyamurunga,0,None
+Rulindo,Clay,Wheat,Season A,4.53,Medium,Urea,40.0,Nyamurunga,0,None
+Rulindo,Clay,Wheat,Season C,3.57,Low,Urea,40.0,Nyamurunga,0,None
+Rusizi,Loam,Wheat,Season B,4.41,Medium,Urea,40.0,Nzeli,0,None
+Kamonyi,Loam,Wheat,Season A,3.6,Medium,Urea,40.0,Nzeli,0,None
+Rulindo,Clay,Wheat,Season B,2.35,Medium,Urea,40.0,Nyamurunga,0,None
+Muhanga,Loam,Wheat,Season C,3.0,Low,Urea,43.0,Nzeli,0,None
+Gakenke,Volcanic,Wheat,Season B,4.93,Medium,Urea,40.0,Nyamurunga,0,None
+Rusizi,Loam,Wheat,Season A,0.29,High,NPK,40.0,Nzeli,0,None
+Rulindo,Clay,Wheat,Season A,0.13,Medium,Urea,40.0,Nyamurunga,0,None
+Rulindo,Clay,Wheat,Season B,0.4,Medium,Urea,40.0,Nyamurunga,0,None
+Gakenke,Volcanic,Wheat,Season C,0.66,Medium,Urea,48.0,Nyamurunga,0,None
+Gakenke,Volcanic,Wheat,Season A,2.2,Medium,Urea,40.0,Nyamurunga,0,None
+Muhanga,Loam,Wheat,Season A,1.16,Low,Urea,46.0,Nzeli,0,None
+Gakenke,Volcanic,Wheat,Season C,4.69,High,Urea,40.0,Nyamurunga,0,None
+Kicukiro,Loam,Wheat,Season B,1.73,Low,Urea,40.0,Nzeli,0,None
+Gicumbi,Clay,Wheat,Season C,4.56,Medium,Urea,40.0,Nyamurunga,0,None
+Gasabo,Loam,Wheat,Season A,2.63,Low,Urea,46.0,Nzeli,0,None
+Muhanga,Loam,Wheat,Season C,0.65,Medium,Urea,40.0,Nzeli,0,None
+Gakenke,Volcanic,Wheat,Season A,4.36,Medium,NPK,40.0,Nyamurunga,0,None
+Muhanga,Loam,Wheat,Season C,2.29,Medium,Urea,40.0,Nzeli,0,None
+Rubavu,Volcanic,Wheat,Season C,1.36,High,Urea,40.0,Nyamurunga,0,None
+Kamonyi,Loam,Wheat,Season C,0.15,Medium,Urea,41.0,Nzeli,0,None
+Rusizi,Loam,Wheat,Season A,2.62,High,Urea,40.0,Nzeli,0,None
+Muhanga,Loam,Wheat,Season C,4.83,Medium,Urea,55.0,Nzeli,0,None
+Karongi,Clay,Wheat,Season B,1.18,High,Urea,40.0,Nyamurunga,0,None
+Rusizi,Loam,Wheat,Season C,1.6,High,Urea,40.0,Nzeli,0,None
+Rusizi,Loam,Wheat,Season A,0.31,High,DAP,40.0,Nzeli,0,None
+Rulindo,Clay,Wheat,Season A,4.3,Low,Urea,40.0,Nyamurunga,0,None
+Muhanga,Loam,Wheat,Season C,1.55,Medium,Urea,40.0,Nzeli,0,None
+Rulindo,Clay,Wheat,Season A,4.88,Low,Urea,40.0,Nyamurunga,0,None
+Rulindo,Clay,Wheat,Season A,0.56,Medium,Urea,40.0,Nyamurunga,0,None
+Gakenke,Volcanic,Wheat,Season A,3.72,Medium,Urea,40.0,Nyamurunga,0,None
+Rusizi,Loam,Wheat,Season B,3.24,Medium,Urea,40.0,Nzeli,0,None
+Gasabo,Loam,Wheat,Season A,4.25,Low,Urea,40.0,Nzeli,0,None
+Gakenke,Volcanic,Wheat,Season B,3.69,Medium,Urea,40.0,Nyamurunga,0,None
+Rubavu,Volcanic,Wheat,Season C,2.4,High,Urea,40.0,Nyamurunga,0,None
+Muhanga,Loam,Wheat,Season C,0.43,Medium,DAP,40.0,Nzeli,0,None
+Gakenke,Volcanic,Wheat,Season B,0.75,High,Urea,40.0,Nyamurunga,0,None
+Rulindo,Clay,Wheat,Season A,0.97,Medium,Urea,40.0,Nyamurunga,0,None
+Gasabo,Loam,Wheat,Season B,1.46,Low,Urea,40.0,Nzeli,0,None
+Gakenke,Volcanic,Wheat,Season B,4.97,Medium,Urea,40.0,Nyamurunga,0,None
+Kicukiro,Loam,Wheat,Season B,0.66,Medium,Urea,40.0,Nzeli,0,None
+Gasabo,Loam,Wheat,Season C,0.89,Low,Urea,40.0,Nzeli,0,None
+Gakenke,Volcanic,Wheat,Season C,0.62,High,Urea,42.0,Nyamurunga,0,None
+Gicumbi,Clay,Wheat,Season C,1.57,Medium,Urea,40.0,Nyamurunga,0,None
+Rubavu,Volcanic,Wheat,Season B,1.05,High,Urea,40.0,Nyamurunga,0,None
+Rubavu,Volcanic,Wheat,Season C,2.63,Medium,Urea,40.0,Nyamurunga,0,None
+Gicumbi,Clay,Wheat,Season A,1.19,Medium,Urea,40.0,Nyamurunga,0,None
+Muhanga,Loam,Wheat,Season A,4.62,Medium,Urea,40.0,Nzeli,0,None
+Rulindo,Clay,Wheat,Season B,2.97,Low,Urea,40.0,Nyamurunga,0,None
+Gakenke,Volcanic,Wheat,Season C,1.02,Medium,Urea,40.0,Nyamurunga,0,None
+Muhanga,Loam,Wheat,Season A,1.52,Medium,Urea,40.0,Nzeli,0,None
+Rulindo,Clay,Wheat,Season B,1.29,Low,Urea,40.0,Nyamurunga,0,None
+Rulindo,Clay,Wheat,Season B,0.91,Low,Urea,40.0,Nyamurunga,0,None
+Rulindo,Clay,Wheat,Season C,1.08,Medium,Urea,40.0,Nyamurunga,0,None
+Gakenke,Volcanic,Wheat,Season B,4.03,High,Urea,40.0,Nyamurunga,0,None
+Gakenke,Volcanic,Wheat,Season B,5.0,High,Urea,40.0,Nyamurunga,0,None
+Rulindo,Clay,Wheat,Season B,2.71,Low,Urea,40.0,Nyamurunga,0,None
+Gicumbi,Clay,Wheat,Season B,4.37,Medium,Urea,40.0,Nyamurunga,0,None
+Nyarugenge,Loam,Wheat,Season A,3.91,Low,Urea,40.0,Nzeli,0,None
+Rusizi,Loam,Wheat,Season B,1.38,High,Urea,40.0,Nzeli,0,None
+Rusizi,Loam,Wheat,Season B,3.01,Medium,Urea,40.0,Nzeli,0,None
+Rulindo,Clay,Wheat,Season B,2.19,Low,Urea,40.0,Nyamurunga,0,None
+Rusizi,Loam,Wheat,Season A,4.91,Medium,Urea,47.0,Nzeli,0,None
+Rusizi,Loam,Wheat,Season C,4.52,High,NPK,40.0,Nzeli,0,None
+Rwamagana,Loam,Wheat,Season C,4.85,Low,NPK,40.0,Nzeli,0,None
+Rusizi,Loam,Wheat,Season A,4.87,High,Urea,40.0,Nzeli,0,None
+Gasabo,Loam,Wheat,Season C,1.89,Low,Urea,40.0,Nzeli,0,None
+Gakenke,Volcanic,Wheat,Season C,4.42,High,Urea,40.0,Nyamurunga,0,None
+Gasabo,Loam,Wheat,Season B,4.52,Medium,Urea,40.0,Nzeli,0,None
+Rulindo,Clay,Wheat,Season B,0.69,Low,Urea,40.0,Nyamurunga,0,None
+Gasabo,Loam,Wheat,Season B,1.85,Low,Urea,40.0,Nzeli,0,None
+Gasabo,Loam,Wheat,Season B,1.44,Low,Urea,40.0,Nzeli,0,None
+Muhanga,Loam,Wheat,Season A,4.56,Low,Urea,40.0,Nzeli,0,None
+Rulindo,Clay,Wheat,Season A,3.57,Low,NPK,40.0,Nyamurunga,0,None
+Rulindo,Clay,Wheat,Season A,2.96,Medium,Urea,40.0,Nyamurunga,0,None
+Kamonyi,Loam,Wheat,Season C,0.5,Medium,Urea,40.0,Nzeli,0,None
+Gasabo,Loam,Wheat,Season C,3.66,Low,Urea,40.0,Nzeli,0,None
+Muhanga,Loam,Wheat,Season A,3.19,Medium,NPK,40.0,Nzeli,0,None
+Kicukiro,Loam,Wheat,Season C,2.42,Low,Urea,40.0,Nzeli,0,None
+Rubavu,Volcanic,Wheat,Season B,3.16,High,Urea,40.0,Nyamurunga,0,None
+Rusizi,Loam,Wheat,Season A,1.28,High,Urea,40.0,Nzeli,0,None
+Gasabo,Loam,Wheat,Season C,4.04,Low,Urea,40.0,Nzeli,0,None
+Gakenke,Volcanic,Wheat,Season C,1.45,Medium,Urea,40.0,Nyamurunga,0,None
+Gicumbi,Clay,Wheat,Season B,4.3,Medium,Urea,40.0,Nyamurunga,0,None
+Rwamagana,Loam,Wheat,Season B,3.53,Medium,Urea,40.0,Nzeli,0,None
+Kicukiro,Loam,Wheat,Season A,2.41,Low,NPK,40.0,Nzeli,0,None
+Muhanga,Loam,Wheat,Season B,3.62,Medium,Urea,40.0,Nzeli,0,None
+Gakenke,Volcanic,Wheat,Season C,4.8,High,Urea,40.0,Nyamurunga,0,None
+Rulindo,Clay,Wheat,Season A,2.85,Low,Urea,40.0,Nyamurunga,0,None
+Kamonyi,Loam,Wheat,Season B,3.04,Medium,Urea,40.0,Nzeli,0,None
+Rulindo,Clay,Wheat,Season C,2.28,Medium,Urea,40.0,Nyamurunga,0,None
+Burera,Volcanic,Wheat,Season A,2.55,High,Urea,40.0,Nyamurunga,0,None
+Muhanga,Loam,Wheat,Season A,1.28,Medium,NPK,40.0,Nzeli,0,None
+Rusizi,Loam,Wheat,Season A,0.43,Medium,Urea,40.0,Nzeli,0,None
+Rulindo,Clay,Wheat,Season C,3.49,Medium,Urea,40.0,Nyamurunga,0,None
+Burera,Volcanic,Wheat,Season B,3.49,High,Urea,40.0,Nyamurunga,0,None
+Rusizi,Loam,Wheat,Season C,4.88,Medium,Urea,40.0,Nzeli,0,None
+Muhanga,Loam,Wheat,Season A,0.57,Medium,DAP,40.0,Nzeli,0,None
+Gakenke,Volcanic,Wheat,Season B,3.54,Medium,Urea,40.0,Nyamurunga,0,None
+Ruhango,Loam,Wheat,Season C,4.98,Medium,Urea,49.0,Nzeli,0,None
+Muhanga,Loam,Wheat,Season B,1.21,Medium,Urea,40.0,Nzeli,0,None
+Rulindo,Clay,Wheat,Season B,2.13,Low,Urea,40.0,Nyamurunga,0,None
+Kamonyi,Loam,Wheat,Season A,3.06,Medium,Urea,40.0,Nzeli,0,None
+Rubavu,Volcanic,Wheat,Season A,4.61,High,Urea,40.0,Nyamurunga,0,None
+Rulindo,Clay,Wheat,Season B,0.74,Low,Urea,40.0,Nyamurunga,0,None
+Gakenke,Volcanic,Wheat,Season C,4.38,Medium,Urea,40.0,Nyamurunga,0,None
+Rulindo,Clay,Wheat,Season C,1.3,Low,Urea,40.0,Nyamurunga,0,None
+Gakenke,Volcanic,Wheat,Season B,3.7,Medium,DAP,40.0,Nyamurunga,0,None
+Gasabo,Loam,Wheat,Season B,1.23,Low,Urea,40.0,Nzeli,0,None
+Rulindo,Clay,Wheat,Season A,0.97,Low,Urea,40.0,Nyamurunga,0,None
+Gasabo,Loam,Wheat,Season B,1.55,Medium,Urea,40.0,Nzeli,0,None
+Kamonyi,Loam,Wheat,Season B,2.31,Medium,Urea,40.0,Nzeli,0,None
+Kamonyi,Loam,Wheat,Season B,0.2,Medium,Urea,40.0,Nzeli,0,None
+Rulindo,Clay,Wheat,Season C,1.27,Medium,Urea,40.0,Nyamurunga,0,None
+Rulindo,Clay,Wheat,Season C,3.74,Low,Urea,40.0,Nyamurunga,0,None
+Gakenke,Volcanic,Wheat,Season C,2.26,Medium,Urea,40.0,Nyamurunga,0,None
+Rusizi,Loam,Wheat,Season C,1.01,Medium,DAP,40.0,Nzeli,0,None
+Burera,Volcanic,Wheat,Season B,2.14,High,Urea,40.0,Nyamurunga,0,None
+Rulindo,Clay,Wheat,Season C,4.46,Medium,DAP,40.0,Nyamurunga,0,None
+Kamonyi,Loam,Wheat,Season B,0.55,Medium,Urea,40.0,Nzeli,0,None
+Rulindo,Clay,Wheat,Season C,1.27,Low,Urea,40.0,Nyamurunga,0,None
+Rulindo,Clay,Wheat,Season A,3.78,Low,Urea,40.0,Nyamurunga,0,None
+Rulindo,Clay,Wheat,Season C,0.95,Medium,Urea,40.0,Nyamurunga,0,None
+Ruhango,Loam,Wheat,Season C,1.43,Medium,Urea,40.0,Nzeli,0,None
+Gakenke,Volcanic,Wheat,Season A,0.87,High,Urea,40.0,Nyamurunga,0,None
+Rulindo,Clay,Wheat,Season A,0.2,Medium,Urea,40.0,Nyamurunga,0,None
+Gasabo,Loam,Wheat,Season B,3.5,Medium,Urea,40.0,Nzeli,0,None
+Muhanga,Loam,Wheat,Season B,4.24,Medium,Urea,40.0,Nzeli,0,None
+Gasabo,Loam,Wheat,Season B,3.42,Low,Urea,40.0,Nzeli,0,None
+Muhanga,Loam,Wheat,Season A,2.6,Medium,Urea,40.0,Nzeli,0,None
+Rwamagana,Loam,Wheat,Season B,0.32,Medium,Urea,40.0,Nzeli,0,None
+Gasabo,Loam,Wheat,Season A,4.25,Low,Urea,40.0,Nzeli,0,None
+Rulindo,Clay,Wheat,Season C,2.99,Medium,Urea,40.0,Nyamurunga,0,None
+Burera,Volcanic,Wheat,Season C,2.79,High,Urea,40.0,Nyamurunga,0,None
+Muhanga,Loam,Wheat,Season C,2.17,Medium,Urea,40.0,Nzeli,0,None
+Muhanga,Loam,Wheat,Season A,2.27,Medium,Urea,40.0,Nzeli,0,None
+Rulindo,Clay,Wheat,Season A,0.57,Low,NPK,40.0,Nyamurunga,0,None
+Muhanga,Loam,Wheat,Season B,4.38,Medium,Urea,40.0,Nzeli,0,None
+Gakenke,Volcanic,Wheat,Season A,3.15,Medium,Urea,40.0,Nyamurunga,0,None
+Rusizi,Loam,Wheat,Season C,2.21,High,Urea,40.0,Nzeli,0,None
+Rusizi,Loam,Wheat,Season B,2.29,High,Urea,40.0,Nzeli,0,None
+Rusizi,Loam,Wheat,Season A,3.51,High,Urea,40.0,Nzeli,0,None
+Gakenke,Volcanic,Wheat,Season A,1.45,High,Urea,40.0,Nyamurunga,0,None
+Gakenke,Volcanic,Wheat,Season A,0.84,High,Urea,40.0,Nyamurunga,0,None
+Kamonyi,Loam,Wheat,Season C,2.71,Medium,Urea,40.0,Nzeli,0,None
+Nyarugenge,Loam,Wheat,Season B,2.02,Low,Urea,40.0,Nzeli,0,None
+Karongi,Clay,Wheat,Season C,1.45,High,Urea,40.0,Nyamurunga,0,None
+Kamonyi,Loam,Wheat,Season A,2.12,Medium,Urea,40.0,Nzeli,0,None
+Gakenke,Volcanic,Wheat,Season C,0.59,Medium,Urea,40.0,Nyamurunga,0,None
+Gakenke,Volcanic,Wheat,Season A,4.2,High,Urea,55.0,Nyamurunga,0,None
+Burera,Volcanic,Wheat,Season B,0.29,High,DAP,40.0,Nyamurunga,0,None
+Gicumbi,Clay,Wheat,Season C,0.12,Medium,Urea,40.0,Nyamurunga,0,None
+Rusizi,Loam,Wheat,Season C,2.79,High,Urea,40.0,Nzeli,0,None
+Muhanga,Loam,Wheat,Season B,1.65,Medium,Urea,40.0,Nzeli,0,None
+Gakenke,Volcanic,Wheat,Season B,4.47,High,Urea,40.0,Nyamurunga,0,None
+Ruhango,Loam,Wheat,Season C,1.29,Medium,Urea,40.0,Nzeli,0,None
+Rusizi,Loam,Wheat,Season C,0.52,High,Urea,40.0,Nzeli,0,None
+Muhanga,Loam,Wheat,Season A,0.72,Medium,Urea,40.0,Nzeli,0,None
+Rulindo,Clay,Wheat,Season B,4.36,Medium,Urea,40.0,Nyamurunga,0,None
+Gasabo,Loam,Wheat,Season A,3.98,Low,Urea,41.0,Nzeli,0,None
+Gisagara,Clay,Wheat,Season A,4.8,Medium,Urea,40.0,Nyamurunga,0,None
+Rusizi,Loam,Wheat,Season B,4.12,High,Urea,40.0,Nzeli,0,None
+Kamonyi,Loam,Wheat,Season B,4.25,Medium,Urea,40.0,Nzeli,0,None
+Rulindo,Clay,Wheat,Season A,1.39,Medium,Urea,40.0,Nyamurunga,0,None
+Kamonyi,Loam,Wheat,Season A,0.46,Medium,Urea,43.0,Nzeli,0,None
+Muhanga,Loam,Wheat,Season C,4.56,Medium,Urea,40.0,Nzeli,0,None
+Rusizi,Loam,Wheat,Season B,0.45,Medium,Urea,40.0,Nzeli,0,None
+Burera,Volcanic,Wheat,Season C,2.93,High,Urea,40.0,Nyamurunga,0,None
+Muhanga,Loam,Wheat,Season C,4.05,Medium,Urea,40.0,Nzeli,0,None
+Burera,Volcanic,Wheat,Season C,2.6,High,Urea,40.0,Nyamurunga,0,None
+Muhanga,Loam,Wheat,Season B,3.77,Low,Urea,40.0,Nzeli,0,None
+Rusizi,Loam,Wheat,Season C,2.29,High,Urea,40.0,Nzeli,0,None
+Gicumbi,Clay,Wheat,Season C,1.34,High,Urea,40.0,Nyamurunga,0,None
+Nyarugenge,Loam,Wheat,Season A,1.76,Low,Urea,40.0,Nzeli,0,None
+Kicukiro,Loam,Wheat,Season A,4.79,Low,Urea,40.0,Nzeli,0,None
+Gasabo,Loam,Wheat,Season A,4.4,Medium,Urea,40.0,Nzeli,0,None
+Nyagatare,Sandy,Sorghum,Season C,1.27,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season C,3.79,Low,Urea,40.0,IS20724,0,None
+Kayonza,Sandy,Sorghum,Season C,1.11,Low,Urea,40.0,IS20724,0,None
+Kayonza,Sandy,Sorghum,Season B,3.25,Low,Urea,46.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season C,4.24,Low,Urea,40.0,IS20724,0,None
+Kayonza,Sandy,Sorghum,Season C,0.22,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,0.57,Low,DAP,40.0,IS20724,0,None
+Kayonza,Sandy,Sorghum,Season A,4.92,Low,NPK,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,1.24,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season C,1.46,Low,Urea,40.0,IS20724,0,None
+Bugesera,Sandy,Sorghum,Season B,2.66,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season B,3.81,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,2.6,Low,DAP,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,4.07,Low,Urea,41.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,1.21,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season C,2.87,Low,Urea,43.0,IS20724,0,None
+Gatsibo,Sandy,Sorghum,Season B,1.14,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season C,2.94,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season A,1.03,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,2.2,Low,Urea,43.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season C,4.89,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season B,3.22,Low,Urea,40.0,IS20724,0,None
+Kayonza,Sandy,Sorghum,Season B,2.37,Low,Urea,42.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season C,2.15,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season C,4.79,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season C,4.61,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,2.78,Low,DAP,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,3.39,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,2.95,Low,DAP,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season C,2.81,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,1.13,Low,DAP,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,4.06,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season C,0.44,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,3.1,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,3.75,Low,DAP,40.0,IS20724,0,None
+Bugesera,Sandy,Sorghum,Season B,1.3,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,1.69,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season C,3.12,Low,Urea,40.0,IS20724,0,None
+Kicukiro,Loam,Sorghum,Season C,1.79,Low,NPK,40.0,IS20724,0,None
+Bugesera,Sandy,Sorghum,Season C,4.38,Low,Urea,47.0,IS20724,0,None
+Kicukiro,Loam,Sorghum,Season B,3.33,Low,Urea,40.0,IS20724,0,None
+Kicukiro,Loam,Sorghum,Season A,0.68,Low,Urea,40.0,IS20724,0,None
+Kayonza,Sandy,Sorghum,Season B,4.9,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,1.58,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,3.82,Low,Urea,40.0,IS20724,0,None
+Bugesera,Sandy,Sorghum,Season A,2.24,Low,Urea,40.0,IS20724,0,None
+Bugesera,Sandy,Sorghum,Season B,1.01,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season B,3.64,Low,Urea,40.0,IS20724,0,None
+Kayonza,Sandy,Sorghum,Season C,3.56,Low,Urea,40.0,IS20724,0,None
+Kayonza,Sandy,Sorghum,Season B,4.98,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season A,1.79,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season C,2.18,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,3.82,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,1.57,Low,Urea,40.0,IS20724,0,None
+Kayonza,Sandy,Sorghum,Season A,3.02,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season C,1.74,Low,Urea,40.0,IS20724,0,None
+Kicukiro,Loam,Sorghum,Season B,4.62,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season B,2.94,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season C,3.38,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,3.11,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season A,1.44,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,0.66,Low,Urea,40.0,IS20724,0,None
+Kicukiro,Loam,Sorghum,Season C,1.23,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season B,4.04,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season B,4.28,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,2.98,Low,Urea,40.0,IS20724,0,None
+Kicukiro,Loam,Sorghum,Season B,3.9,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season A,2.42,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,0.87,Low,DAP,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,3.92,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season A,1.33,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season A,2.17,Low,Urea,48.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season C,0.78,Low,Urea,40.0,IS20724,0,None
+Kayonza,Sandy,Sorghum,Season C,4.04,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season A,1.69,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,0.48,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,4.21,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season B,1.95,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,4.74,Low,NPK,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,1.23,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,3.1,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,3.79,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,1.46,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,1.89,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season C,0.29,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,3.36,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,2.18,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season B,3.07,Low,Urea,40.0,IS20724,0,None
+Bugesera,Sandy,Sorghum,Season C,4.07,Low,DAP,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season C,1.46,Low,DAP,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,2.64,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,2.13,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season A,4.13,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,3.54,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,4.12,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,2.23,Low,Urea,40.0,IS20724,0,None
+Kayonza,Sandy,Sorghum,Season C,1.03,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season B,4.71,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,4.83,Low,Urea,40.0,IS20724,0,None
+Kicukiro,Loam,Sorghum,Season B,4.57,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season A,0.89,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season A,3.43,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,0.96,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,3.84,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,0.16,Low,Urea,40.0,IS20724,0,None
+Bugesera,Sandy,Sorghum,Season A,4.68,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season C,1.82,Low,Urea,40.0,IS20724,0,None
+Kayonza,Sandy,Sorghum,Season A,3.12,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,3.14,Low,Urea,40.0,IS20724,0,None
+Kicukiro,Loam,Sorghum,Season C,4.92,Low,NPK,40.0,IS20724,0,None
+Kayonza,Sandy,Sorghum,Season A,2.51,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,2.51,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season C,3.42,Low,NPK,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,1.71,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,0.93,Low,Urea,40.0,IS20724,0,None
+Kayonza,Sandy,Sorghum,Season B,1.06,Low,NPK,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,1.75,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,2.48,Low,Urea,40.0,IS20724,0,None
+Kayonza,Sandy,Sorghum,Season A,1.36,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season A,1.43,Low,NPK,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season A,4.89,Low,Urea,40.0,IS20724,0,None
+Kicukiro,Loam,Sorghum,Season A,1.14,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season A,0.26,Low,Urea,40.0,IS20724,0,None
+Bugesera,Sandy,Sorghum,Season B,3.13,Low,Urea,40.0,IS20724,0,None
+Kayonza,Sandy,Sorghum,Season A,1.74,Low,Urea,42.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season B,4.69,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season B,3.4,Low,Urea,41.0,IS20724,0,None
+Kayonza,Sandy,Sorghum,Season A,0.54,Low,Urea,40.0,IS20724,0,None
+Kayonza,Sandy,Sorghum,Season C,2.6,Low,Urea,41.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,0.61,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season A,0.14,Low,Urea,53.0,IS20724,0,None
+Kayonza,Sandy,Sorghum,Season C,3.37,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,1.14,Low,DAP,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,2.72,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,3.02,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,2.9,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season C,1.57,Low,Urea,40.0,IS20724,0,None
+Kicukiro,Loam,Sorghum,Season A,4.91,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season A,1.29,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season C,0.59,Low,Urea,40.0,IS20724,0,None
+Kayonza,Sandy,Sorghum,Season A,1.92,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,0.93,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season C,3.09,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,4.63,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,4.21,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season C,3.56,Low,NPK,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season C,0.48,Low,NPK,40.0,IS20724,0,None
+Kicukiro,Loam,Sorghum,Season B,3.73,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,3.39,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season C,3.27,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,4.95,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,4.93,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,3.92,Low,Urea,40.0,IS20724,0,None
+Bugesera,Sandy,Sorghum,Season B,0.5,Low,DAP,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season C,4.45,Low,Urea,40.0,IS20724,0,None
+Kicukiro,Loam,Sorghum,Season B,2.11,Low,DAP,40.0,IS20724,0,None
+Bugesera,Sandy,Sorghum,Season A,4.46,Low,Urea,40.0,IS20724,0,None
+Kayonza,Sandy,Sorghum,Season B,1.36,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,3.54,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season C,3.04,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season C,4.78,Low,Urea,40.0,IS20724,0,None
+Kayonza,Sandy,Sorghum,Season A,4.73,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,1.79,Low,Urea,44.0,IS20724,0,None
+Kicukiro,Loam,Sorghum,Season C,2.4,Low,Urea,40.0,IS20724,0,None
+Bugesera,Sandy,Sorghum,Season B,4.46,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season A,2.17,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,3.63,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,3.43,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,4.3,Low,Urea,40.0,IS20724,0,None
+Kayonza,Sandy,Sorghum,Season B,3.45,Low,DAP,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season C,0.16,Low,Urea,40.0,IS20724,0,None
+Kayonza,Sandy,Sorghum,Season C,1.02,Low,NPK,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,4.54,Low,DAP,40.0,IS20724,0,None
+Kicukiro,Loam,Sorghum,Season B,2.22,Low,Urea,40.0,IS20724,0,None
+Kayonza,Sandy,Sorghum,Season C,4.44,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,2.98,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season B,2.93,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season C,4.57,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,0.34,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,4.93,Low,NPK,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,0.55,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,1.78,Low,Urea,40.0,IS20724,0,None
+Kayonza,Sandy,Sorghum,Season A,1.02,Low,Urea,48.0,IS20724,0,None
+Kayonza,Sandy,Sorghum,Season C,3.49,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season C,0.84,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,1.81,Low,Urea,44.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season C,1.77,Low,NPK,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,4.34,Low,Urea,40.0,IS20724,0,None
+Kicukiro,Loam,Sorghum,Season B,4.08,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season C,3.97,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,0.35,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,3.32,Low,Urea,40.0,IS20724,0,None
+Bugesera,Sandy,Sorghum,Season A,1.21,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,1.7,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season C,2.53,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Sorghum,Season B,4.07,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,0.81,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season B,3.9,Low,Urea,40.0,IS20724,0,None
+Nyagatare,Sandy,Sorghum,Season A,1.33,Low,Urea,40.0,IS20724,0,None
+Kayonza,Sandy,Sorghum,Season C,0.48,Low,Urea,40.0,IS20724,0,None
+Kirehe,Sandy,Cassava,Season C,0.83,Low,NPK,40.0,MH95,0,None
+Kicukiro,Loam,Cassava,Season A,1.84,Low,Urea,40.0,MH95,0,None
+Gatsibo,Sandy,Cassava,Season A,3.85,Low,Urea,40.0,MH95,0,None
+Gisagara,Clay,Cassava,Season C,0.35,Medium,NPK,40.0,RAB1,0,None
+Nyarugenge,Loam,Cassava,Season A,4.76,Low,Urea,40.0,MH95,0,None
+Rwamagana,Loam,Cassava,Season A,0.91,Medium,Urea,40.0,MH95,0,None
+Nyarugenge,Loam,Cassava,Season A,3.78,Low,NPK,62.0,MH95,0,None
+Gisagara,Clay,Cassava,Season B,4.34,Medium,Urea,40.0,RAB1,0,None
+Kicukiro,Loam,Cassava,Season B,2.68,Low,NPK,40.0,MH95,0,None
+Nyarugenge,Loam,Cassava,Season C,1.63,Low,NPK,40.0,MH95,0,None
+Gisagara,Clay,Cassava,Season B,0.55,Low,Urea,40.0,RAB1,0,None
+Kicukiro,Loam,Cassava,Season C,2.5,Low,NPK,42.0,MH95,0,None
+Gisagara,Clay,Cassava,Season A,0.18,Medium,NPK,48.0,RAB1,0,None
+Gisagara,Clay,Cassava,Season A,2.31,Medium,Urea,40.0,RAB1,0,None
+Gisagara,Clay,Cassava,Season A,3.45,Medium,Urea,48.0,RAB1,0,None
+Ngoma,Loam,Cassava,Season C,0.69,Low,Urea,40.0,MH95,0,None
+Gisagara,Clay,Cassava,Season B,4.37,Medium,NPK,45.0,RAB1,0,None
+Nyarugenge,Loam,Cassava,Season C,1.97,Medium,NPK,54.0,MH95,0,None
+Gisagara,Clay,Cassava,Season C,3.71,Medium,NPK,65.0,RAB1,0,None
+Nyarugenge,Loam,Cassava,Season A,2.72,Medium,NPK,40.0,MH95,0,None
+Gisagara,Clay,Cassava,Season B,2.74,Medium,NPK,61.0,RAB1,0,None
+Nyanza,Loam,Cassava,Season A,2.69,Medium,Urea,40.0,MH95,0,None
+Kicukiro,Loam,Cassava,Season A,1.59,Medium,Urea,40.0,MH95,0,None
+Gisagara,Clay,Cassava,Season B,4.99,Low,NPK,40.0,RAB1,0,None
+Gatsibo,Sandy,Cassava,Season C,0.31,Medium,Urea,40.0,MH95,0,None
+Gisagara,Clay,Cassava,Season A,3.46,Medium,Urea,40.0,RAB1,0,None
+Ngoma,Loam,Cassava,Season C,4.9,Medium,NPK,40.0,MH95,0,None
+Gisagara,Clay,Cassava,Season C,4.41,Medium,Urea,40.0,RAB1,0,None
+Nyarugenge,Loam,Cassava,Season B,4.86,Medium,NPK,40.0,MH95,0,None
+Kicukiro,Loam,Cassava,Season B,0.97,Low,NPK,42.0,MH95,0,None
+Kicukiro,Loam,Cassava,Season C,4.28,Low,NPK,50.0,MH95,0,None
+Nyarugenge,Loam,Cassava,Season A,3.93,Medium,NPK,40.0,MH95,0,None
+Nyanza,Loam,Cassava,Season A,2.78,Medium,Urea,40.0,MH95,0,None
+Gisagara,Clay,Cassava,Season A,2.23,Medium,Urea,40.0,RAB1,0,None
+Nyarugenge,Loam,Cassava,Season A,3.36,Low,NPK,58.0,MH95,0,None
+Nyanza,Loam,Cassava,Season C,2.9,Medium,NPK,57.0,MH95,0,None
+Nyarugenge,Loam,Cassava,Season B,2.35,Low,NPK,44.0,MH95,0,None
+Nyarugenge,Loam,Cassava,Season A,2.64,Low,Urea,40.0,MH95,0,None
+Gisagara,Clay,Cassava,Season B,3.26,Medium,Urea,40.0,RAB1,0,None
+Gatsibo,Sandy,Cassava,Season C,0.34,Low,Urea,40.0,MH95,0,None
+Nyarugenge,Loam,Cassava,Season A,2.86,Low,Urea,40.0,MH95,0,None
+Kicukiro,Loam,Cassava,Season C,1.66,Low,Urea,40.0,MH95,0,None
+Gisagara,Clay,Cassava,Season C,2.47,Low,Urea,40.0,RAB1,0,None
+Gatsibo,Sandy,Cassava,Season B,1.59,Low,Urea,52.0,MH95,0,None
+Ngoma,Loam,Cassava,Season A,4.18,Medium,NPK,40.0,MH95,0,None
+Ngoma,Loam,Cassava,Season B,2.6,Medium,NPK,40.0,MH95,0,None
+Rwamagana,Loam,Cassava,Season A,1.24,Medium,NPK,44.0,MH95,0,None
+Nyarugenge,Loam,Cassava,Season A,0.13,Medium,NPK,43.0,MH95,0,None
+Gatsibo,Sandy,Cassava,Season A,4.15,Medium,NPK,40.0,MH95,0,None
+Ruhango,Loam,Cassava,Season A,3.51,Medium,Urea,40.0,MH95,0,None
+Rwamagana,Loam,Cassava,Season B,2.36,Medium,Urea,40.0,MH95,0,None
+Kirehe,Sandy,Cassava,Season C,2.39,Low,Urea,40.0,MH95,0,None
+Nyarugenge,Loam,Cassava,Season A,3.98,Low,NPK,45.0,MH95,0,None
+Kamonyi,Loam,Cassava,Season C,0.83,Medium,Urea,43.0,MH95,0,None
+Gisagara,Clay,Cassava,Season B,0.52,Low,NPK,40.0,RAB1,0,None
+Nyarugenge,Loam,Cassava,Season B,2.18,Medium,NPK,48.0,MH95,0,None
+Gisagara,Clay,Cassava,Season C,4.85,Medium,Urea,40.0,RAB1,0,None
+Nyarugenge,Loam,Cassava,Season C,3.83,Low,NPK,40.0,MH95,0,None
+Kicukiro,Loam,Cassava,Season C,3.91,Low,Urea,48.0,MH95,0,None
+Gasabo,Loam,Cassava,Season B,2.22,Medium,NPK,40.0,MH95,0,None
+Nyarugenge,Loam,Cassava,Season B,1.17,Medium,Urea,40.0,MH95,0,None
+Gatsibo,Sandy,Cassava,Season C,1.7,Medium,Urea,40.0,MH95,0,None
+Gisagara,Clay,Cassava,Season C,3.56,Low,Urea,40.0,RAB1,0,None
+Gisagara,Clay,Cassava,Season C,1.09,Low,Urea,40.0,RAB1,0,None
+Nyarugenge,Loam,Cassava,Season C,1.72,Low,Urea,40.0,MH95,0,None
+Nyarugenge,Loam,Cassava,Season C,2.78,Medium,Urea,40.0,MH95,0,None
+Kamonyi,Loam,Cassava,Season A,1.14,Medium,NPK,44.0,MH95,0,None
+Kicukiro,Loam,Cassava,Season C,0.38,Low,NPK,40.0,MH95,0,None
+Nyarugenge,Loam,Cassava,Season C,4.0,Low,NPK,40.0,MH95,0,None
+Nyarugenge,Loam,Cassava,Season C,4.28,Low,NPK,53.0,MH95,0,None
+Gisagara,Clay,Cassava,Season B,0.42,Medium,NPK,57.0,RAB1,0,None
+Gisagara,Clay,Cassava,Season C,1.14,Medium,Urea,65.0,RAB1,0,None
+Kicukiro,Loam,Cassava,Season C,2.58,Low,Urea,41.0,MH95,0,None
+Gisagara,Clay,Cassava,Season B,1.21,Medium,Urea,40.0,RAB1,0,None
+Nyarugenge,Loam,Cassava,Season A,1.68,Medium,Urea,40.0,MH95,0,None
+Gatsibo,Sandy,Cassava,Season B,1.75,Low,NPK,40.0,MH95,0,None
+Gisagara,Clay,Cassava,Season B,3.14,Medium,NPK,51.0,RAB1,0,None
+Gisagara,Clay,Cassava,Season B,1.57,Medium,NPK,49.0,RAB1,0,None
+Gisagara,Clay,Cassava,Season A,2.76,Low,Urea,40.0,RAB1,0,None
+Gisagara,Clay,Cassava,Season C,4.22,Medium,NPK,70.0,RAB1,0,None
+Gisagara,Clay,Cassava,Season C,1.62,Low,Urea,40.0,RAB1,0,None
+Gisagara,Clay,Cassava,Season A,3.31,Low,NPK,43.0,RAB1,0,None
+Gisagara,Clay,Cassava,Season B,4.69,Low,Urea,40.0,RAB1,0,None
+Nyarugenge,Loam,Cassava,Season B,3.36,Low,NPK,40.0,MH95,0,None
+Kayonza,Sandy,Cassava,Season A,1.33,Low,Urea,45.0,MH95,0,None
+Gisagara,Clay,Cassava,Season B,4.33,Medium,Urea,53.0,RAB1,0,None
+Nyarugenge,Loam,Cassava,Season C,4.95,Low,Urea,40.0,MH95,0,None
+Gisagara,Clay,Cassava,Season A,1.56,Medium,Urea,40.0,RAB1,0,None
+Gisagara,Clay,Cassava,Season C,3.98,Low,Urea,51.0,RAB1,0,None
+Gisagara,Clay,Cassava,Season B,3.94,Low,Urea,40.0,RAB1,0,None
+Rwamagana,Loam,Cassava,Season B,4.37,Medium,Urea,53.0,MH95,0,None
+Kicukiro,Loam,Cassava,Season C,3.06,Medium,NPK,46.0,MH95,0,None
+Kirehe,Sandy,Cassava,Season B,1.77,Low,Urea,42.0,MH95,0,None
+Nyarugenge,Loam,Cassava,Season B,3.28,Medium,Urea,40.0,MH95,0,None
+Kicukiro,Loam,Cassava,Season A,1.44,Low,NPK,41.0,MH95,0,None
+Rwamagana,Loam,Cassava,Season A,3.0,Medium,Urea,40.0,MH95,0,None
+Gatsibo,Sandy,Cassava,Season C,4.9,Low,NPK,40.0,MH95,0,None
+Gisagara,Clay,Cassava,Season A,3.12,Low,Urea,40.0,RAB1,0,None
+Kicukiro,Loam,Cassava,Season C,1.72,Medium,Urea,40.0,MH95,0,None
+Kicukiro,Loam,Cassava,Season A,3.3,Low,NPK,72.0,MH95,0,None
+Nyarugenge,Loam,Cassava,Season B,2.87,Medium,Urea,52.0,MH95,0,None
+Rwamagana,Loam,Cassava,Season B,0.83,Medium,NPK,40.0,MH95,0,None
+Kicukiro,Loam,Cassava,Season A,1.05,Low,NPK,40.0,MH95,0,None
+Gisagara,Clay,Cassava,Season C,4.26,Medium,Urea,50.0,RAB1,0,None
+Gisagara,Clay,Cassava,Season A,0.49,Medium,NPK,41.0,RAB1,0,None
+Gisagara,Clay,Cassava,Season A,3.12,Medium,NPK,40.0,RAB1,0,None
+Nyarugenge,Loam,Cassava,Season B,1.36,Low,NPK,51.0,MH95,0,None
+Kirehe,Sandy,Cassava,Season A,4.02,Low,NPK,40.0,MH95,0,None
+Gisagara,Clay,Cassava,Season A,3.43,Low,NPK,40.0,RAB1,0,None
+Ngoma,Loam,Cassava,Season C,4.32,Medium,NPK,40.0,MH95,0,None
+Kicukiro,Loam,Cassava,Season A,2.67,Low,NPK,40.0,MH95,0,None
+Gisagara,Clay,Cassava,Season C,3.35,Medium,Urea,59.0,RAB1,0,None
+Gatsibo,Sandy,Cassava,Season C,1.58,Low,Urea,40.0,MH95,0,None
+Kayonza,Sandy,Cassava,Season B,3.45,Low,NPK,67.0,MH95,0,None
+Nyarugenge,Loam,Cassava,Season A,3.95,Medium,NPK,74.0,MH95,0,None
+Kayonza,Sandy,Cassava,Season C,2.97,Low,Urea,50.0,MH95,0,None
+Kayonza,Sandy,Cassava,Season B,1.97,Low,Urea,40.0,MH95,0,None
+Gisagara,Clay,Cassava,Season C,3.42,Medium,Urea,40.0,RAB1,0,None
+Nyarugenge,Loam,Cassava,Season C,3.94,Low,NPK,47.0,MH95,0,None
+Kicukiro,Loam,Cassava,Season B,3.92,Low,Urea,40.0,MH95,0,None
+Gatsibo,Sandy,Cassava,Season B,1.5,Low,Urea,45.0,MH95,0,None
+Gisagara,Clay,Cassava,Season A,2.95,Low,NPK,60.0,RAB1,0,None
+Ngoma,Loam,Cassava,Season B,3.33,Medium,Urea,40.0,MH95,0,None
+Nyarugenge,Loam,Cassava,Season C,4.08,Low,NPK,40.0,MH95,0,None
+Ngoma,Loam,Cassava,Season C,2.57,Low,NPK,40.0,MH95,0,None
+Gisagara,Clay,Cassava,Season A,1.79,Medium,NPK,40.0,RAB1,0,None
+Ngoma,Loam,Cassava,Season A,0.58,Medium,Urea,40.0,MH95,0,None
+Kicukiro,Loam,Cassava,Season C,0.57,Low,Urea,40.0,MH95,0,None
+Gatsibo,Sandy,Cassava,Season C,4.03,Low,NPK,40.0,MH95,0,None
+Nyarugenge,Loam,Cassava,Season A,1.97,Low,Urea,40.0,MH95,0,None
+Kayonza,Sandy,Cassava,Season B,1.16,Low,Urea,64.0,MH95,0,None
+Gisagara,Clay,Cassava,Season A,1.12,Medium,Urea,40.0,RAB1,0,None
+Gisagara,Clay,Cassava,Season C,4.74,Medium,NPK,42.0,RAB1,0,None
+Nyarugenge,Loam,Cassava,Season C,1.25,Medium,Urea,61.0,MH95,0,None
+Kayonza,Sandy,Cassava,Season C,3.23,Low,NPK,40.0,MH95,0,None
+Kayonza,Sandy,Cassava,Season A,0.54,Low,Urea,56.0,MH95,0,None
+Ruhango,Loam,Cassava,Season B,0.47,Medium,Urea,40.0,MH95,0,None
+Kayonza,Sandy,Cassava,Season A,1.45,Low,NPK,57.0,MH95,0,None
+Gisagara,Clay,Cassava,Season B,2.25,Low,DAP,40.0,RAB1,0,None
+Gisagara,Clay,Cassava,Season C,4.03,Medium,NPK,41.0,RAB1,0,None
+Gisagara,Clay,Cassava,Season A,1.46,Low,NPK,52.0,RAB1,0,None
+Kicukiro,Loam,Cassava,Season C,2.41,Low,NPK,63.0,MH95,0,None
+Nyarugenge,Loam,Cassava,Season B,1.99,Low,Urea,40.0,MH95,0,None
+Kicukiro,Loam,Cassava,Season C,3.06,Medium,NPK,40.0,MH95,0,None
+Nyarugenge,Loam,Cassava,Season A,4.69,Low,NPK,40.0,MH95,0,None
+Gisagara,Clay,Cassava,Season B,4.46,Medium,NPK,59.0,RAB1,0,None
+Ruhango,Loam,Cassava,Season C,0.95,Medium,Urea,40.0,MH95,0,None
+Gisagara,Clay,Cassava,Season B,1.38,Medium,Urea,40.0,RAB1,0,None
+Gisagara,Clay,Cassava,Season A,3.56,Low,Urea,42.0,RAB1,0,None
+Gisagara,Clay,Cassava,Season A,3.28,Medium,Urea,40.0,RAB1,0,None
+Nyarugenge,Loam,Cassava,Season B,4.15,Medium,Urea,40.0,MH95,0,None
+Gisagara,Clay,Cassava,Season A,0.86,Low,Urea,44.0,RAB1,0,None
+Rwamagana,Loam,Cassava,Season A,3.63,Medium,NPK,40.0,MH95,0,None
+Gisagara,Clay,Cassava,Season B,4.31,Medium,Urea,40.0,RAB1,0,None
+Gisagara,Clay,Cassava,Season C,2.16,Low,NPK,51.0,RAB1,0,None
+Gisagara,Clay,Cassava,Season B,0.3,Medium,Urea,40.0,RAB1,0,None
+Rwamagana,Loam,Cassava,Season B,4.58,Medium,NPK,40.0,MH95,0,None
+Nyarugenge,Loam,Cassava,Season A,0.49,Medium,NPK,58.0,MH95,0,None
+Gisagara,Clay,Cassava,Season C,2.5,Medium,NPK,40.0,RAB1,0,None
+Nyarugenge,Loam,Cassava,Season C,2.86,Medium,NPK,40.0,MH95,0,None
+Kicukiro,Loam,Cassava,Season C,3.62,Low,Urea,40.0,MH95,0,None
+Rwamagana,Loam,Cassava,Season B,0.95,Medium,NPK,40.0,MH95,0,None
+Kayonza,Sandy,Cassava,Season A,4.07,Low,Urea,40.0,MH95,0,None
+Gisagara,Clay,Cassava,Season C,3.6,Medium,NPK,40.0,RAB1,0,None
+Rwamagana,Loam,Cassava,Season A,2.08,Medium,NPK,43.0,MH95,0,None
+Gisagara,Clay,Cassava,Season B,1.44,Medium,Urea,40.0,RAB1,0,None
+Nyarugenge,Loam,Cassava,Season A,0.35,Low,NPK,40.0,MH95,0,None
+Gisagara,Clay,Cassava,Season A,2.11,Low,NPK,43.0,RAB1,0,None
+Gisagara,Clay,Cassava,Season B,1.1,Low,Urea,62.0,RAB1,0,None
+Gisagara,Clay,Cassava,Season B,2.03,Medium,Urea,53.0,RAB1,0,None
+Kamonyi,Loam,Cassava,Season A,0.33,Medium,Urea,41.0,MH95,0,None
+Gisagara,Clay,Cassava,Season A,2.33,Low,Urea,55.0,RAB1,0,None
+Kicukiro,Loam,Cassava,Season C,4.26,Low,NPK,40.0,MH95,0,None
+Ngoma,Loam,Cassava,Season C,4.63,Low,Urea,40.0,MH95,0,None
+Kayonza,Sandy,Cassava,Season C,2.74,Low,Urea,40.0,MH95,0,None
+Ruhango,Loam,Cassava,Season B,1.4,Medium,NPK,62.0,MH95,0,None
+Nyarugenge,Loam,Cassava,Season B,4.39,Medium,Urea,40.0,MH95,0,None
+Gisagara,Clay,Cassava,Season A,3.31,Medium,Urea,40.0,RAB1,0,None
+Nyarugenge,Loam,Cassava,Season A,4.67,Medium,NPK,40.0,MH95,0,None
+Kicukiro,Loam,Cassava,Season B,4.2,Low,Urea,40.0,MH95,0,None
+Gisagara,Clay,Cassava,Season A,0.88,Medium,Urea,48.0,RAB1,0,None
+Gisagara,Clay,Cassava,Season A,1.17,Low,NPK,58.0,RAB1,0,None
+Gisagara,Clay,Cassava,Season B,0.56,Medium,Urea,46.0,RAB1,0,None
+Gatsibo,Sandy,Cassava,Season B,1.96,Low,NPK,41.0,MH95,0,None
+Gisagara,Clay,Cassava,Season B,3.33,Low,Urea,40.0,RAB1,0,None
+Gisagara,Clay,Cassava,Season C,1.54,Medium,NPK,54.0,RAB1,0,None
+Gatsibo,Sandy,Cassava,Season B,4.43,Medium,NPK,49.0,MH95,0,None
+Gisagara,Clay,Cassava,Season A,1.3,Low,NPK,40.0,RAB1,0,None
+Rwamagana,Loam,Cassava,Season A,0.73,Medium,NPK,40.0,MH95,0,None
+Gatsibo,Sandy,Cassava,Season C,2.05,Medium,NPK,40.0,MH95,0,None
+Kayonza,Sandy,Cassava,Season A,1.34,Low,Urea,40.0,MH95,0,None
+Gisagara,Clay,Cassava,Season A,4.61,Medium,DAP,40.0,RAB1,0,None
+Kicukiro,Loam,Cassava,Season C,0.95,Medium,NPK,50.0,MH95,0,None
+Ngoma,Loam,Cassava,Season B,1.15,Medium,NPK,40.0,MH95,0,None
+Nyarugenge,Loam,Cassava,Season C,1.22,Medium,Urea,55.0,MH95,0,None
+Kicukiro,Loam,Cassava,Season B,2.62,Low,NPK,40.0,MH95,0,None
+Nyanza,Loam,Cassava,Season A,3.51,Medium,Urea,40.0,MH95,0,None
+Ngoma,Loam,Cassava,Season A,1.33,Medium,Urea,54.0,MH95,0,None
+Gisagara,Clay,Cassava,Season A,4.2,Medium,Urea,42.0,RAB1,0,None
+Gisagara,Clay,Cassava,Season B,1.49,Low,NPK,40.0,RAB1,0,None
+Nyarugenge,Loam,Sweet Potato,Season C,2.49,Medium,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season C,3.79,Low,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season A,3.64,Low,Urea,40.0,Ceredo,0,None
+Gisagara,Clay,Sweet Potato,Season B,3.98,Low,Urea,40.0,Kemb10,0,None
+Nyarugenge,Loam,Sweet Potato,Season C,0.99,Medium,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season C,2.34,Low,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season B,2.09,Low,NPK,40.0,Ceredo,0,None
+Ruhango,Loam,Sweet Potato,Season C,0.92,Medium,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season B,2.24,Low,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season A,0.7,Low,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season A,3.91,Low,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season A,3.74,Medium,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season C,0.51,Low,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season A,3.1,Low,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season A,4.53,Low,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season A,3.52,Low,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season C,3.7,Medium,NPK,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season B,4.16,Medium,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season B,1.6,Low,Urea,40.0,Ceredo,0,None
+Nyanza,Loam,Sweet Potato,Season C,2.02,Medium,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season C,3.18,Low,NPK,40.0,Ceredo,0,None
+Kamonyi,Loam,Sweet Potato,Season B,4.82,Medium,DAP,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season B,2.39,Low,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season B,3.7,Medium,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season A,4.62,Medium,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season C,0.13,Medium,NPK,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season C,2.96,Low,Urea,40.0,Ceredo,0,None
+Rwamagana,Loam,Sweet Potato,Season A,3.84,Medium,Urea,40.0,Ceredo,0,None
+Kamonyi,Loam,Sweet Potato,Season A,4.48,Medium,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season B,2.63,Low,DAP,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season B,1.68,Low,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season A,0.64,Medium,Urea,40.0,Ceredo,0,None
+Gisagara,Clay,Sweet Potato,Season A,0.77,Low,NPK,40.0,Kemb10,0,None
+Gisagara,Clay,Sweet Potato,Season C,0.37,Low,Urea,40.0,Kemb10,0,None
+Ruhango,Loam,Sweet Potato,Season A,3.99,Medium,NPK,40.0,Ceredo,0,None
+Ruhango,Loam,Sweet Potato,Season A,1.93,Medium,Urea,40.0,Ceredo,0,None
+Ruhango,Loam,Sweet Potato,Season B,3.37,Medium,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season B,1.69,Low,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season A,3.68,Medium,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season A,2.16,Low,Urea,40.0,Ceredo,0,None
+Gisagara,Clay,Sweet Potato,Season A,2.22,Low,Urea,40.0,Kemb10,0,None
+Kicukiro,Loam,Sweet Potato,Season C,3.18,Low,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season A,1.62,Low,DAP,40.0,Ceredo,0,None
+Ruhango,Loam,Sweet Potato,Season C,1.86,Medium,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season C,2.97,Low,DAP,40.0,Ceredo,0,None
+Ruhango,Loam,Sweet Potato,Season C,0.97,Medium,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season B,1.78,Low,DAP,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season A,2.16,Medium,Urea,40.0,Ceredo,0,None
+Gisagara,Clay,Sweet Potato,Season B,3.69,Low,NPK,40.0,Kemb10,0,None
+Nyarugenge,Loam,Sweet Potato,Season B,3.84,Low,Urea,40.0,Ceredo,0,None
+Kamonyi,Loam,Sweet Potato,Season A,0.81,Medium,DAP,40.0,Ceredo,0,None
+Gisagara,Clay,Sweet Potato,Season B,4.5,Medium,Urea,40.0,Kemb10,0,None
+Gatsibo,Sandy,Sweet Potato,Season C,1.33,Low,DAP,40.0,Kemb10,0,None
+Gisagara,Clay,Sweet Potato,Season A,2.01,Low,Urea,40.0,Kemb10,0,None
+Gasabo,Loam,Sweet Potato,Season A,0.28,Medium,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season B,2.21,Low,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season B,1.86,Low,Urea,40.0,Ceredo,0,None
+Ruhango,Loam,Sweet Potato,Season B,4.89,Low,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season B,3.98,Medium,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season A,2.51,Medium,Urea,40.0,Ceredo,0,None
+Gisagara,Clay,Sweet Potato,Season A,4.77,Low,DAP,40.0,Kemb10,0,None
+Kicukiro,Loam,Sweet Potato,Season A,1.45,Low,Urea,40.0,Ceredo,0,None
+Gisagara,Clay,Sweet Potato,Season C,3.4,Medium,Urea,40.0,Kemb10,0,None
+Ruhango,Loam,Sweet Potato,Season C,1.3,Medium,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season A,0.38,Low,Urea,40.0,Ceredo,0,None
+Ruhango,Loam,Sweet Potato,Season A,3.75,Medium,DAP,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season B,4.1,Low,NPK,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season C,3.0,Low,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season A,1.69,Low,Urea,40.0,Ceredo,0,None
+Gasabo,Loam,Sweet Potato,Season B,2.42,Medium,Urea,40.0,Ceredo,0,None
+Ngoma,Loam,Sweet Potato,Season A,1.51,Low,Urea,42.0,Ceredo,0,None
+Ruhango,Loam,Sweet Potato,Season B,0.59,Medium,Urea,40.0,Ceredo,0,None
+Gisagara,Clay,Sweet Potato,Season A,2.59,Medium,Urea,40.0,Kemb10,0,None
+Nyarugenge,Loam,Sweet Potato,Season C,0.6,Medium,NPK,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season A,4.91,Low,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season A,1.08,Low,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season B,0.82,Medium,NPK,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season C,1.15,Medium,NPK,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season B,3.09,Low,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season A,5.0,Low,Urea,40.0,Ceredo,0,None
+Muhanga,Loam,Sweet Potato,Season B,3.85,Medium,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season B,3.99,Medium,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season C,0.59,Low,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season A,0.48,Low,NPK,40.0,Ceredo,0,None
+Gisagara,Clay,Sweet Potato,Season A,2.15,Medium,Urea,40.0,Kemb10,0,None
+Rwamagana,Loam,Sweet Potato,Season C,1.14,Low,Urea,40.0,Ceredo,0,None
+Gasabo,Loam,Sweet Potato,Season B,2.06,Medium,Urea,40.0,Ceredo,0,None
+Gisagara,Clay,Sweet Potato,Season C,2.35,Medium,Urea,40.0,Kemb10,0,None
+Nyarugenge,Loam,Sweet Potato,Season B,4.28,Low,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season C,4.47,Low,DAP,40.0,Ceredo,0,None
+Gisagara,Clay,Sweet Potato,Season C,3.95,Medium,Urea,40.0,Kemb10,0,None
+Gisagara,Clay,Sweet Potato,Season A,4.79,Low,Urea,40.0,Kemb10,0,None
+Kicukiro,Loam,Sweet Potato,Season C,4.43,Low,NPK,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season B,2.73,Low,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season B,1.2,Low,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season C,3.38,Low,Urea,40.0,Ceredo,0,None
+Gatsibo,Sandy,Sweet Potato,Season A,2.68,Low,Urea,40.0,Kemb10,0,None
+Rwamagana,Loam,Sweet Potato,Season C,1.76,Medium,Urea,40.0,Ceredo,0,None
+Gisagara,Clay,Sweet Potato,Season B,4.02,Medium,NPK,40.0,Kemb10,0,None
+Ruhango,Loam,Sweet Potato,Season C,0.67,Medium,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season A,1.17,Low,Urea,40.0,Ceredo,0,None
+Rwamagana,Loam,Sweet Potato,Season B,4.66,Medium,NPK,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season A,2.65,Low,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season C,0.78,Low,Urea,40.0,Ceredo,0,None
+Gisagara,Clay,Sweet Potato,Season A,3.68,Medium,Urea,40.0,Kemb10,0,None
+Gatsibo,Sandy,Sweet Potato,Season A,2.97,Low,Urea,40.0,Kemb10,0,None
+Kamonyi,Loam,Sweet Potato,Season C,2.18,Medium,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season C,4.42,Medium,Urea,40.0,Ceredo,0,None
+Gasabo,Loam,Sweet Potato,Season A,0.94,Medium,NPK,44.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season C,2.23,Medium,Urea,40.0,Ceredo,0,None
+Gisagara,Clay,Sweet Potato,Season A,4.55,Low,DAP,40.0,Kemb10,0,None
+Kicukiro,Loam,Sweet Potato,Season A,2.78,Low,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season B,1.55,Low,DAP,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season B,4.35,Low,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season C,2.49,Low,NPK,40.0,Ceredo,0,None
+Kayonza,Sandy,Sweet Potato,Season B,0.45,Low,Urea,40.0,Kemb10,0,None
+Gisagara,Clay,Sweet Potato,Season C,1.76,Medium,Urea,40.0,Kemb10,0,None
+Gisagara,Clay,Sweet Potato,Season C,3.78,Medium,NPK,40.0,Kemb10,0,None
+Rwamagana,Loam,Sweet Potato,Season B,3.94,Medium,Urea,40.0,Ceredo,0,None
+Ruhango,Loam,Sweet Potato,Season C,2.85,Medium,Urea,40.0,Ceredo,0,None
+Gisagara,Clay,Sweet Potato,Season B,0.92,Medium,Urea,40.0,Kemb10,0,None
+Nyarugenge,Loam,Sweet Potato,Season B,2.49,Low,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season C,0.62,Low,Urea,40.0,Ceredo,0,None
+Ruhango,Loam,Sweet Potato,Season B,4.37,Medium,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season C,4.45,Low,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season B,1.76,Low,DAP,40.0,Ceredo,0,None
+Gisagara,Clay,Sweet Potato,Season C,1.43,Low,NPK,40.0,Kemb10,0,None
+Kicukiro,Loam,Sweet Potato,Season C,0.82,Medium,Urea,40.0,Ceredo,0,None
+Kamonyi,Loam,Sweet Potato,Season A,4.33,Medium,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season A,4.51,Low,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season B,4.08,Low,Urea,40.0,Ceredo,0,None
+Gisagara,Clay,Sweet Potato,Season B,1.7,Medium,Urea,40.0,Kemb10,0,None
+Nyarugenge,Loam,Sweet Potato,Season A,4.98,Low,Urea,40.0,Ceredo,0,None
+Rwamagana,Loam,Sweet Potato,Season B,3.85,Medium,DAP,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season B,2.55,Low,Urea,40.0,Ceredo,0,None
+Ngoma,Loam,Sweet Potato,Season C,3.1,Low,Urea,40.0,Ceredo,0,None
+Gisagara,Clay,Sweet Potato,Season B,4.72,Medium,Urea,40.0,Kemb10,0,None
+Ngoma,Loam,Sweet Potato,Season A,4.37,Low,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season B,3.59,Low,Urea,40.0,Ceredo,0,None
+Gisagara,Clay,Sweet Potato,Season A,4.7,Medium,Urea,40.0,Kemb10,0,None
+Nyarugenge,Loam,Sweet Potato,Season C,3.1,Low,NPK,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season B,2.26,Low,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season C,3.2,Low,NPK,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season A,2.32,Medium,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season C,2.72,Medium,Urea,40.0,Ceredo,0,None
+Gisagara,Clay,Sweet Potato,Season B,0.46,Low,Urea,40.0,Kemb10,0,None
+Kicukiro,Loam,Sweet Potato,Season B,1.9,Medium,Urea,40.0,Ceredo,0,None
+Gisagara,Clay,Sweet Potato,Season A,0.38,Medium,Urea,40.0,Kemb10,0,None
+Nyarugenge,Loam,Sweet Potato,Season B,2.7,Low,NPK,40.0,Ceredo,0,None
+Gisagara,Clay,Sweet Potato,Season B,1.48,Medium,DAP,40.0,Kemb10,0,None
+Kicukiro,Loam,Sweet Potato,Season C,4.01,Medium,Urea,40.0,Ceredo,0,None
+Kamonyi,Loam,Sweet Potato,Season A,3.8,Medium,DAP,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season C,0.64,Low,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season C,2.69,Medium,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season A,4.43,Low,DAP,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season C,3.06,Low,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season B,4.26,Low,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season A,1.63,Medium,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season A,2.16,Low,Urea,40.0,Ceredo,0,None
+Kayonza,Sandy,Sweet Potato,Season B,0.69,Low,NPK,40.0,Kemb10,0,None
+Ngoma,Loam,Sweet Potato,Season A,4.48,Medium,DAP,40.0,Ceredo,0,None
+Ruhango,Loam,Sweet Potato,Season B,4.99,Medium,Urea,40.0,Ceredo,0,None
+Ruhango,Loam,Sweet Potato,Season A,0.24,Medium,DAP,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season A,1.08,Low,Urea,40.0,Ceredo,0,None
+Gisagara,Clay,Sweet Potato,Season B,0.77,Medium,Urea,40.0,Kemb10,0,None
+Nyarugenge,Loam,Sweet Potato,Season C,2.19,Low,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season C,4.86,Low,NPK,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season C,1.26,Low,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season A,0.66,Low,Urea,40.0,Ceredo,0,None
+Ruhango,Loam,Sweet Potato,Season A,4.09,Medium,Urea,40.0,Ceredo,0,None
+Gisagara,Clay,Sweet Potato,Season A,4.91,Medium,Urea,40.0,Kemb10,0,None
+Kicukiro,Loam,Sweet Potato,Season B,0.89,Low,Urea,40.0,Ceredo,0,None
+Gisagara,Clay,Sweet Potato,Season A,0.27,Medium,Urea,40.0,Kemb10,0,None
+Kicukiro,Loam,Sweet Potato,Season C,1.54,Medium,Urea,40.0,Ceredo,0,None
+Gisagara,Clay,Sweet Potato,Season C,1.0,Medium,Urea,40.0,Kemb10,0,None
+Ruhango,Loam,Sweet Potato,Season C,0.56,Medium,Urea,40.0,Ceredo,0,None
+Gisagara,Clay,Sweet Potato,Season B,1.79,Low,DAP,40.0,Kemb10,0,None
+Kicukiro,Loam,Sweet Potato,Season B,1.84,Low,Urea,40.0,Ceredo,0,None
+Ruhango,Loam,Sweet Potato,Season B,0.13,Low,NPK,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season C,1.62,Low,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season C,4.55,Low,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season C,4.18,Low,Urea,40.0,Ceredo,0,None
+Ruhango,Loam,Sweet Potato,Season B,0.64,Medium,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season A,4.71,Low,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season B,4.35,Low,NPK,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season A,2.46,Low,DAP,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season A,4.87,Low,Urea,40.0,Ceredo,0,None
+Kicukiro,Loam,Sweet Potato,Season B,3.97,Low,Urea,40.0,Ceredo,0,None
+Nyarugenge,Loam,Sweet Potato,Season B,1.05,Low,Urea,40.0,Ceredo,0,None
+Gisagara,Clay,Sweet Potato,Season B,3.48,Low,Urea,40.0,Kemb10,0,None
+Nyarugenge,Loam,Sweet Potato,Season C,4.83,Low,Urea,40.0,Ceredo,0,None
+Gasabo,Loam,Sweet Potato,Season B,4.97,Medium,Urea,40.0,Ceredo,0,None
+Gasabo,Loam,Sweet Potato,Season A,2.87,Medium,DAP,40.0,Ceredo,0,None
+Ruhango,Loam,Sweet Potato,Season A,4.25,Medium,Urea,40.0,Ceredo,0,None
+Rwamagana,Loam,Sweet Potato,Season B,0.99,Medium,NPK,40.0,Ceredo,0,None
+Gisagara,Clay,Sweet Potato,Season A,1.67,Medium,Urea,40.0,Kemb10,0,None
+Ngoma,Loam,Sweet Potato,Season B,4.25,Low,Urea,40.0,Ceredo,0,None
+Kayonza,Sandy,Sweet Potato,Season B,2.13,Low,Urea,40.0,Kemb10,0,None
+Gisagara,Clay,Sweet Potato,Season A,2.95,Medium,Urea,40.0,Kemb10,0,None
+Gasabo,Loam,Sweet Potato,Season B,3.76,Medium,Urea,40.0,Ceredo,0,None
+Rwamagana,Loam,Soybeans,Season C,3.41,Low,None,0.0,Pekin,0,None
+Gatsibo,Sandy,Soybeans,Season B,1.29,Medium,NPK,40.0,Soya1,0,None
+Gatsibo,Sandy,Soybeans,Season C,0.3,Medium,Urea,40.0,Soya1,0,None
+Nyagatare,Sandy,Soybeans,Season B,1.01,Low,DAP,40.0,Soya1,0,None
+Rwamagana,Loam,Soybeans,Season A,3.43,Medium,DAP,40.0,Pekin,0,None
+Kamonyi,Loam,Soybeans,Season A,1.86,Medium,Urea,40.0,Pekin,0,None
+Kayonza,Sandy,Soybeans,Season B,1.57,Medium,Urea,40.0,Soya1,0,None
+Rusizi,Loam,Soybeans,Season A,0.31,Medium,None,0.0,Pekin,0,None
+Rwamagana,Loam,Soybeans,Season A,3.79,Medium,Urea,40.0,Pekin,0,None
+Kayonza,Sandy,Soybeans,Season A,2.28,Medium,NPK,40.0,Soya1,0,None
+Nyagatare,Sandy,Soybeans,Season C,4.16,Medium,Urea,40.0,Soya1,0,None
+Kayonza,Sandy,Soybeans,Season C,2.76,Low,NPK,40.0,Soya1,0,None
+Nyagatare,Sandy,Soybeans,Season A,4.77,Low,NPK,40.0,Soya1,0,None
+Kirehe,Sandy,Soybeans,Season A,4.57,Low,Urea,40.0,Soya1,0,None
+Rwamagana,Loam,Soybeans,Season A,0.97,Low,NPK,40.0,Pekin,0,None
+Rwamagana,Loam,Soybeans,Season B,0.84,Medium,DAP,40.0,Pekin,0,None
+Gatsibo,Sandy,Soybeans,Season B,0.84,Medium,None,0.0,Soya1,0,None
+Rwamagana,Loam,Soybeans,Season A,2.1,Low,None,0.0,Pekin,0,None
+Nyagatare,Sandy,Soybeans,Season C,1.71,Medium,None,0.0,Soya1,0,None
+Bugesera,Sandy,Soybeans,Season B,0.31,Low,Urea,40.0,Soya1,0,None
+Rusizi,Loam,Soybeans,Season C,1.99,Medium,DAP,40.0,Pekin,0,None
+Ngoma,Loam,Soybeans,Season C,4.12,Low,None,0.0,Pekin,0,None
+Rwamagana,Loam,Soybeans,Season A,2.15,Medium,NPK,40.0,Pekin,0,None
+Bugesera,Sandy,Soybeans,Season B,1.51,Medium,DAP,40.0,Soya1,0,None
+Nyagatare,Sandy,Soybeans,Season A,1.87,Medium,NPK,40.0,Soya1,0,None
+Gatsibo,Sandy,Soybeans,Season B,3.89,Low,DAP,40.0,Soya1,0,None
+Rusizi,Loam,Soybeans,Season B,2.85,Medium,None,0.0,Pekin,0,None
+Rwamagana,Loam,Soybeans,Season A,1.42,Medium,None,0.0,Pekin,0,None
+Kamonyi,Loam,Soybeans,Season A,4.42,Medium,None,0.0,Pekin,0,None
+Kayonza,Sandy,Soybeans,Season B,2.77,Low,Urea,40.0,Soya1,0,None
+Kirehe,Sandy,Soybeans,Season A,3.16,Low,NPK,40.0,Soya1,0,None
+Nyagatare,Sandy,Soybeans,Season B,1.43,Low,None,0.0,Soya1,0,None
+Kicukiro,Loam,Soybeans,Season C,4.21,Low,Urea,40.0,Pekin,0,None
+Kayonza,Sandy,Soybeans,Season C,1.44,Low,None,0.0,Soya1,0,None
+Gatsibo,Sandy,Soybeans,Season C,4.3,Medium,DAP,40.0,Soya1,0,None
+Ngoma,Loam,Soybeans,Season B,3.54,Medium,NPK,40.0,Pekin,0,None
+Kayonza,Sandy,Soybeans,Season A,0.12,Low,NPK,40.0,Soya1,0,None
+Kayonza,Sandy,Soybeans,Season C,0.59,Low,None,0.0,Soya1,0,None
+Kicukiro,Loam,Soybeans,Season B,3.02,Low,DAP,40.0,Pekin,0,None
+Nyagatare,Sandy,Soybeans,Season C,1.04,Low,None,0.0,Soya1,0,None
+Kicukiro,Loam,Soybeans,Season B,4.88,Medium,NPK,40.0,Pekin,0,None
+Rwamagana,Loam,Soybeans,Season C,0.62,Medium,NPK,40.0,Pekin,0,None
+Ngoma,Loam,Soybeans,Season A,0.73,Low,Urea,40.0,Pekin,0,None
+Rwamagana,Loam,Soybeans,Season B,0.9,Medium,NPK,40.0,Pekin,0,None
+Kirehe,Sandy,Soybeans,Season A,2.36,Low,None,0.0,Soya1,0,None
+Rwamagana,Loam,Soybeans,Season B,1.58,Medium,NPK,40.0,Pekin,0,None
+Rwamagana,Loam,Soybeans,Season B,3.85,Medium,NPK,40.0,Pekin,0,None
+Gatsibo,Sandy,Soybeans,Season A,3.59,Medium,DAP,40.0,Soya1,0,None
+Gatsibo,Sandy,Soybeans,Season B,4.19,Medium,None,0.0,Soya1,0,None
+Kayonza,Sandy,Soybeans,Season B,4.55,Medium,NPK,40.0,Soya1,0,None
+Rwamagana,Loam,Soybeans,Season C,4.74,Medium,NPK,40.0,Pekin,0,None
+Ngoma,Loam,Soybeans,Season A,1.19,Medium,Urea,40.0,Pekin,0,None
+Rwamagana,Loam,Soybeans,Season A,1.79,Medium,DAP,40.0,Pekin,0,None
+Rwamagana,Loam,Soybeans,Season B,2.24,Medium,DAP,40.0,Pekin,0,None
+Rwamagana,Loam,Soybeans,Season B,2.66,Medium,NPK,40.0,Pekin,0,None
+Gatsibo,Sandy,Soybeans,Season A,1.06,Medium,NPK,40.0,Soya1,0,None
+Kayonza,Sandy,Soybeans,Season B,4.8,Low,None,0.0,Soya1,0,None
+Gatsibo,Sandy,Soybeans,Season C,4.67,Medium,None,0.0,Soya1,0,None
+Gatsibo,Sandy,Soybeans,Season C,0.31,Medium,Urea,40.0,Soya1,0,None
+Kirehe,Sandy,Soybeans,Season B,4.57,Low,None,0.0,Soya1,0,None
+Nyagatare,Sandy,Soybeans,Season C,0.61,Medium,None,0.0,Soya1,0,None
+Nyagatare,Sandy,Soybeans,Season C,0.94,Medium,None,0.0,Soya1,0,None
+Rwamagana,Loam,Soybeans,Season C,2.87,Medium,Urea,40.0,Pekin,0,None
+Nyagatare,Sandy,Soybeans,Season C,4.63,Low,DAP,40.0,Soya1,0,None
+Ngoma,Loam,Soybeans,Season A,3.37,Low,Urea,40.0,Pekin,0,None
+Gatsibo,Sandy,Soybeans,Season B,2.91,Medium,None,0.0,Soya1,0,None
+Kamonyi,Loam,Soybeans,Season B,2.12,Medium,DAP,40.0,Pekin,0,None
+Rwamagana,Loam,Soybeans,Season C,3.58,Medium,None,0.0,Pekin,0,None
+Kayonza,Sandy,Soybeans,Season B,1.83,Medium,None,0.0,Soya1,0,None
+Kayonza,Sandy,Soybeans,Season C,4.44,Medium,DAP,40.0,Soya1,0,None
+Kamonyi,Loam,Soybeans,Season A,2.36,Medium,NPK,40.0,Pekin,0,None
+Nyagatare,Sandy,Soybeans,Season A,1.48,Low,NPK,40.0,Soya1,0,None
+Nyagatare,Sandy,Soybeans,Season C,4.78,Medium,NPK,40.0,Soya1,0,None
+Gatsibo,Sandy,Soybeans,Season C,0.65,Medium,NPK,40.0,Soya1,0,None
+Nyagatare,Sandy,Soybeans,Season B,2.6,Medium,NPK,40.0,Soya1,0,None
+Kamonyi,Loam,Soybeans,Season B,3.09,Medium,NPK,40.0,Pekin,0,None
+Kayonza,Sandy,Soybeans,Season C,3.4,Low,DAP,40.0,Soya1,0,None
+Ngoma,Loam,Soybeans,Season C,4.1,Medium,None,0.0,Pekin,0,None
+Gatsibo,Sandy,Soybeans,Season A,2.23,Medium,None,0.0,Soya1,0,None
+Rwamagana,Loam,Soybeans,Season B,1.28,Medium,NPK,40.0,Pekin,0,None
+Gatsibo,Sandy,Soybeans,Season B,2.4,Medium,None,0.0,Soya1,0,None
+Ngoma,Loam,Soybeans,Season B,0.71,Medium,DAP,40.0,Pekin,0,None
+Ngoma,Loam,Soybeans,Season C,0.79,Medium,Urea,40.0,Pekin,0,None
+Ngoma,Loam,Soybeans,Season B,3.01,Medium,NPK,40.0,Pekin,0,None
+Rusizi,Loam,Soybeans,Season C,1.11,Medium,DAP,40.0,Pekin,0,None
+Rusizi,Loam,Soybeans,Season A,1.66,Medium,NPK,40.0,Pekin,0,None
+Gatsibo,Sandy,Soybeans,Season A,2.73,Medium,NPK,40.0,Soya1,0,None
+Ngoma,Loam,Soybeans,Season B,1.02,Medium,NPK,40.0,Pekin,0,None
+Ngoma,Loam,Soybeans,Season B,3.49,Medium,NPK,40.0,Pekin,0,None
+Ngoma,Loam,Soybeans,Season B,3.34,Medium,None,0.0,Pekin,0,None
+Kicukiro,Loam,Soybeans,Season A,2.0,Low,NPK,40.0,Pekin,0,None
+Kayonza,Sandy,Soybeans,Season A,1.17,Medium,DAP,40.0,Soya1,0,None
+Rwamagana,Loam,Soybeans,Season B,3.81,Medium,DAP,40.0,Pekin,0,None
+Rwamagana,Loam,Soybeans,Season C,2.81,Medium,NPK,40.0,Pekin,0,None
+Nyagatare,Sandy,Soybeans,Season A,2.41,Low,NPK,40.0,Soya1,0,None
+Kayonza,Sandy,Soybeans,Season B,1.82,Medium,DAP,40.0,Soya1,0,None
+Gatsibo,Sandy,Soybeans,Season A,0.65,Medium,NPK,40.0,Soya1,0,None
+Kicukiro,Loam,Soybeans,Season B,4.65,Low,None,0.0,Pekin,0,None
+Gatsibo,Sandy,Soybeans,Season A,4.26,Medium,NPK,40.0,Soya1,0,None
+Ngoma,Loam,Soybeans,Season B,2.17,Medium,Urea,40.0,Pekin,0,None
+Kamonyi,Loam,Soybeans,Season B,4.93,Medium,DAP,40.0,Pekin,0,None
+Gatsibo,Sandy,Soybeans,Season B,4.2,Medium,Urea,40.0,Soya1,0,None
+Ngoma,Loam,Soybeans,Season A,1.89,Medium,None,0.0,Pekin,0,None
+Ngoma,Loam,Soybeans,Season C,2.89,Medium,NPK,40.0,Pekin,0,None
+Gatsibo,Sandy,Soybeans,Season B,0.5,Low,None,0.0,Soya1,0,None
+Gatsibo,Sandy,Soybeans,Season C,2.59,Low,DAP,40.0,Soya1,0,None
+Kayonza,Sandy,Soybeans,Season C,3.74,Low,NPK,40.0,Soya1,0,None
+Ngoma,Loam,Soybeans,Season A,0.12,Medium,NPK,40.0,Pekin,0,None
+Ngoma,Loam,Soybeans,Season A,0.59,Medium,DAP,40.0,Pekin,0,None
+Gatsibo,Sandy,Soybeans,Season C,4.14,Medium,NPK,40.0,Soya1,0,None
+Gatsibo,Sandy,Soybeans,Season B,1.24,Medium,NPK,40.0,Soya1,0,None
+Rwamagana,Loam,Soybeans,Season C,3.18,Medium,NPK,40.0,Pekin,0,None
+Kamonyi,Loam,Soybeans,Season B,3.29,Medium,DAP,40.0,Pekin,0,None
+Ngoma,Loam,Soybeans,Season B,4.29,Medium,DAP,40.0,Pekin,0,None
+Gatsibo,Sandy,Soybeans,Season B,1.16,Medium,None,0.0,Soya1,0,None
+Kamonyi,Loam,Soybeans,Season A,1.03,Medium,NPK,40.0,Pekin,0,None
+Kamonyi,Loam,Soybeans,Season B,0.26,Medium,None,0.0,Pekin,0,None
+Rwamagana,Loam,Soybeans,Season B,1.13,Medium,Urea,40.0,Pekin,0,None
+Rwamagana,Loam,Soybeans,Season A,3.36,Medium,NPK,40.0,Pekin,0,None
+Gatsibo,Sandy,Soybeans,Season B,3.83,Medium,NPK,40.0,Soya1,0,None
+Kamonyi,Loam,Soybeans,Season A,4.91,Medium,DAP,40.0,Pekin,0,None
+Rwamagana,Loam,Soybeans,Season B,4.37,Medium,Urea,40.0,Pekin,0,None
+Rwamagana,Loam,Soybeans,Season A,2.25,Low,Urea,40.0,Pekin,0,None
+Nyagatare,Sandy,Soybeans,Season C,1.46,Low,NPK,40.0,Soya1,0,None
+Gatsibo,Sandy,Soybeans,Season C,1.33,Medium,NPK,40.0,Soya1,0,None
+Rusizi,Loam,Soybeans,Season B,1.43,Medium,NPK,40.0,Pekin,0,None
+Ngoma,Loam,Soybeans,Season B,3.06,Medium,Urea,40.0,Pekin,0,None
+Gatsibo,Sandy,Soybeans,Season B,4.15,Medium,NPK,40.0,Soya1,0,None
+Rwamagana,Loam,Soybeans,Season A,1.12,Medium,DAP,40.0,Pekin,0,None
+Nyagatare,Sandy,Soybeans,Season B,4.67,Low,NPK,40.0,Soya1,0,None
+Gatsibo,Sandy,Soybeans,Season A,1.43,Medium,NPK,40.0,Soya1,0,None
+Kamonyi,Loam,Soybeans,Season B,3.7,Medium,DAP,40.0,Pekin,0,None
+Ngoma,Loam,Soybeans,Season A,1.25,Low,NPK,40.0,Pekin,0,None
+Ngoma,Loam,Soybeans,Season C,0.15,Low,DAP,40.0,Pekin,0,None
+Nyagatare,Sandy,Soybeans,Season B,3.54,Medium,NPK,40.0,Soya1,0,None
+Rwamagana,Loam,Soybeans,Season A,3.4,Medium,NPK,40.0,Pekin,0,None
+Kirehe,Sandy,Soybeans,Season B,3.2,Low,Urea,40.0,Soya1,0,None
+Kamonyi,Loam,Soybeans,Season A,1.44,Medium,None,0.0,Pekin,0,None
+Bugesera,Sandy,Soybeans,Season C,3.67,Low,NPK,40.0,Soya1,0,None
+Kayonza,Sandy,Soybeans,Season C,1.76,Low,NPK,40.0,Soya1,0,None
+Gatsibo,Sandy,Soybeans,Season C,4.36,Medium,None,0.0,Soya1,0,None
+Kayonza,Sandy,Soybeans,Season B,1.4,Low,None,0.0,Soya1,0,None
+Rusizi,Loam,Soybeans,Season C,1.8,Medium,NPK,40.0,Pekin,0,None
+Rwamagana,Loam,Soybeans,Season C,1.01,Medium,DAP,40.0,Pekin,0,None
+Ngoma,Loam,Soybeans,Season B,1.69,Medium,NPK,40.0,Pekin,0,None
+Huye,Loam,Soybeans,Season B,3.61,Medium,NPK,40.0,Pekin,0,None
+Rwamagana,Loam,Soybeans,Season C,1.32,Medium,NPK,40.0,Pekin,0,None
+Nyagatare,Sandy,Soybeans,Season C,0.21,Low,None,0.0,Soya1,0,None
+Rwamagana,Loam,Soybeans,Season A,2.76,Medium,None,0.0,Pekin,0,None
+Kayonza,Sandy,Soybeans,Season B,4.33,Low,None,0.0,Soya1,0,None
+Muhanga,Loam,Soybeans,Season B,1.7,Medium,DAP,40.0,Pekin,0,None
+Rwamagana,Loam,Soybeans,Season A,0.77,Medium,NPK,40.0,Pekin,0,None
+Kayonza,Sandy,Soybeans,Season C,3.59,Medium,NPK,40.0,Soya1,0,None
+Kicukiro,Loam,Soybeans,Season C,4.67,Low,None,0.0,Pekin,0,None
+Kayonza,Sandy,Soybeans,Season B,3.49,Medium,NPK,40.0,Soya1,0,None
+Ngoma,Loam,Soybeans,Season A,4.52,Medium,NPK,40.0,Pekin,0,None
+Rwamagana,Loam,Soybeans,Season B,3.88,Medium,None,0.0,Pekin,0,None
+Kirehe,Sandy,Soybeans,Season A,1.94,Low,DAP,40.0,Soya1,0,None
+Kayonza,Sandy,Soybeans,Season A,3.97,Low,NPK,40.0,Soya1,0,None
+Rwamagana,Loam,Soybeans,Season A,4.79,Medium,NPK,40.0,Pekin,0,None
+Ngoma,Loam,Soybeans,Season A,2.08,Medium,None,0.0,Pekin,0,None
+Kicukiro,Loam,Soybeans,Season C,3.76,Low,Urea,40.0,Pekin,0,None
+Kirehe,Sandy,Soybeans,Season B,2.71,Low,NPK,40.0,Soya1,0,None
+Gatsibo,Sandy,Soybeans,Season C,2.79,Medium,NPK,40.0,Soya1,0,None
+Nyagatare,Sandy,Soybeans,Season B,0.41,Medium,Urea,40.0,Soya1,0,None
+Kayonza,Sandy,Soybeans,Season A,1.18,Low,None,0.0,Soya1,0,None
+Kicukiro,Loam,Soybeans,Season A,1.96,Low,NPK,40.0,Pekin,0,None
+Gatsibo,Sandy,Soybeans,Season B,0.55,Medium,DAP,40.0,Soya1,0,None
+Rwamagana,Loam,Soybeans,Season A,3.28,Medium,DAP,40.0,Pekin,0,None
+Gatsibo,Sandy,Soybeans,Season B,2.73,Medium,NPK,40.0,Soya1,0,None
+Rusizi,Loam,Soybeans,Season A,1.25,Medium,Urea,40.0,Pekin,0,None
+Gatsibo,Sandy,Soybeans,Season B,3.21,Medium,None,0.0,Soya1,0,None
+Ngoma,Loam,Soybeans,Season B,4.64,Medium,NPK,40.0,Pekin,0,None
+Ngoma,Loam,Soybeans,Season C,0.2,Low,NPK,40.0,Pekin,0,None
+Nyagatare,Sandy,Soybeans,Season A,1.6,Medium,DAP,40.0,Soya1,0,None
+Rwamagana,Loam,Soybeans,Season A,1.01,Low,NPK,40.0,Pekin,0,None
+Ngoma,Loam,Soybeans,Season A,2.55,Medium,NPK,40.0,Pekin,0,None
+Rwamagana,Loam,Soybeans,Season C,1.07,Medium,NPK,40.0,Pekin,0,None
+Rwamagana,Loam,Soybeans,Season C,2.24,Medium,None,0.0,Pekin,0,None
+Rwamagana,Loam,Soybeans,Season B,2.88,Medium,NPK,40.0,Pekin,0,None
+Kayonza,Sandy,Soybeans,Season A,1.47,Low,DAP,40.0,Soya1,0,None
+Gatsibo,Sandy,Soybeans,Season C,2.9,Low,NPK,40.0,Soya1,0,None
+Bugesera,Sandy,Soybeans,Season A,1.8,Low,DAP,40.0,Soya1,0,None
+Rwamagana,Loam,Soybeans,Season B,0.35,Medium,None,0.0,Pekin,0,None
+Rwamagana,Loam,Soybeans,Season C,1.3,Low,Urea,40.0,Pekin,0,None
+Rusizi,Loam,Soybeans,Season C,1.7,Medium,Urea,40.0,Pekin,0,None
+Rwamagana,Loam,Soybeans,Season B,2.35,Low,None,0.0,Pekin,0,None
+Ngoma,Loam,Soybeans,Season A,1.63,Medium,None,0.0,Pekin,0,None
+Rwamagana,Loam,Soybeans,Season B,4.33,Medium,NPK,40.0,Pekin,0,None
+Nyagatare,Sandy,Soybeans,Season A,4.48,Low,DAP,40.0,Soya1,0,None
+Rwamagana,Loam,Soybeans,Season A,4.3,Medium,NPK,40.0,Pekin,0,None
+Kayonza,Sandy,Soybeans,Season A,4.61,Medium,None,0.0,Soya1,0,None
+Ngoma,Loam,Soybeans,Season B,1.85,Low,NPK,40.0,Pekin,0,None
+Bugesera,Sandy,Soybeans,Season C,1.98,Medium,NPK,40.0,Soya1,0,None
+Nyagatare,Sandy,Soybeans,Season A,4.07,Low,Urea,40.0,Soya1,0,None
+Gatsibo,Sandy,Soybeans,Season B,4.14,Low,None,0.0,Soya1,0,None
+Ngoma,Loam,Soybeans,Season A,2.75,Low,NPK,40.0,Pekin,0,None
+Ngoma,Loam,Soybeans,Season A,2.21,Medium,DAP,40.0,Pekin,0,None
+Rwamagana,Loam,Soybeans,Season B,3.37,Medium,NPK,40.0,Pekin,0,None
+Rusizi,Loam,Soybeans,Season B,1.38,Medium,Urea,40.0,Pekin,0,None
+Ngoma,Loam,Tomato,Season C,4.29,Medium,Urea,40.0,Roma,0,None
+Ngoma,Loam,Tomato,Season A,0.2,Medium,Urea,77.0,Roma,0,None
+Ruhango,Loam,Tomato,Season A,3.41,High,DAP,45.0,Roma,1,Mancozeb
+Huye,Loam,Tomato,Season B,4.38,High,Urea,74.0,Roma,0,None
+Nyanza,Loam,Tomato,Season B,1.36,Medium,NPK,40.0,Roma,0,None
+Rwamagana,Loam,Tomato,Season A,2.09,Medium,DAP,54.0,Roma,0,None
+Rwamagana,Loam,Tomato,Season B,1.92,Medium,DAP,40.0,Roma,0,None
+Rwamagana,Loam,Tomato,Season A,3.3,Medium,Urea,40.0,Roma,0,None
+Ngoma,Loam,Tomato,Season B,0.11,Medium,NPK,40.0,Roma,0,None
+Rwamagana,Loam,Tomato,Season A,2.98,Medium,Urea,40.0,Roma,1,Mancozeb
+Kayonza,Sandy,Tomato,Season B,0.19,Medium,Urea,59.0,Assila,1,Mancozeb
+Rusizi,Loam,Tomato,Season B,2.88,Medium,NPK,40.0,Roma,0,None
+Rwamagana,Loam,Tomato,Season A,0.98,Medium,Urea,86.0,Roma,1,Mancozeb
+Nyarugenge,Loam,Tomato,Season C,3.84,Medium,Urea,40.0,Roma,0,None
+Nyarugenge,Loam,Tomato,Season B,0.89,Medium,DAP,75.0,Roma,1,Mancozeb
+Rwamagana,Loam,Tomato,Season B,2.52,Medium,DAP,40.0,Roma,0,None
+Kamonyi,Loam,Tomato,Season A,1.61,Medium,Urea,55.0,Roma,1,Mancozeb
+Nyanza,Loam,Tomato,Season B,3.17,Medium,NPK,40.0,Roma,0,None
+Rusizi,Loam,Tomato,Season A,3.7,Medium,DAP,96.0,Roma,0,None
+Rusizi,Loam,Tomato,Season C,1.72,High,DAP,42.0,Roma,1,Mancozeb
+Rusizi,Loam,Tomato,Season A,4.7,High,NPK,40.0,Roma,0,None
+Ruhango,Loam,Tomato,Season C,2.8,Medium,Urea,53.0,Roma,1,Mancozeb
+Rusizi,Loam,Tomato,Season C,3.68,Medium,NPK,40.0,Roma,0,None
+Nyarugenge,Loam,Tomato,Season C,1.47,Medium,DAP,57.0,Roma,0,None
+Kamonyi,Loam,Tomato,Season C,2.35,Medium,NPK,43.0,Roma,0,None
+Nyanza,Loam,Tomato,Season A,3.5,High,None,0.0,Roma,1,Mancozeb
+Rwamagana,Loam,Tomato,Season B,1.0,Medium,NPK,40.0,Roma,0,None
+Rusizi,Loam,Tomato,Season A,4.76,High,Urea,40.0,Roma,0,None
+Nyanza,Loam,Tomato,Season B,1.15,High,NPK,40.0,Roma,0,None
+Rusizi,Loam,Tomato,Season A,3.53,Medium,NPK,40.0,Roma,0,None
+Kamonyi,Loam,Tomato,Season A,4.59,Medium,DAP,63.0,Roma,1,Mancozeb
+Rwamagana,Loam,Tomato,Season A,2.6,Medium,NPK,40.0,Roma,0,None
+Kicukiro,Loam,Tomato,Season A,4.41,Medium,NPK,40.0,Roma,0,None
+Ngoma,Loam,Tomato,Season C,1.63,Medium,NPK,40.0,Roma,0,None
+Nyarugenge,Loam,Tomato,Season A,1.18,Medium,NPK,67.0,Roma,0,None
+Karongi,Clay,Tomato,Season B,1.46,High,Urea,40.0,Assila,1,Mancozeb
+Ruhango,Loam,Tomato,Season B,4.0,Medium,Urea,55.0,Roma,0,None
+Muhanga,Loam,Tomato,Season A,0.8,Medium,DAP,42.0,Roma,0,None
+Nyarugenge,Loam,Tomato,Season B,1.39,Medium,DAP,84.0,Roma,1,Mancozeb
+Gasabo,Loam,Tomato,Season B,1.1,Medium,DAP,40.0,Roma,0,None
+Rusizi,Loam,Tomato,Season C,1.53,High,Urea,76.0,Roma,1,Mancozeb
+Rwamagana,Loam,Tomato,Season B,1.09,Medium,Urea,40.0,Roma,1,Mancozeb
+Gasabo,Loam,Tomato,Season B,1.55,Medium,NPK,40.0,Roma,0,None
+Kicukiro,Loam,Tomato,Season B,2.23,Medium,Urea,40.0,Roma,0,None
+Nyanza,Loam,Tomato,Season C,3.67,High,Urea,40.0,Roma,0,None
+Rwamagana,Loam,Tomato,Season A,4.57,Medium,Urea,40.0,Roma,1,Mancozeb
+Rwamagana,Loam,Tomato,Season C,2.0,Medium,DAP,40.0,Roma,0,None
+Nyanza,Loam,Tomato,Season B,2.33,High,Urea,40.0,Roma,0,None
+Rwamagana,Loam,Tomato,Season B,1.02,Medium,NPK,40.0,Roma,0,None
+Kamonyi,Loam,Tomato,Season C,3.02,Medium,NPK,40.0,Roma,0,None
+Kayonza,Sandy,Tomato,Season C,2.52,Medium,DAP,73.0,Assila,0,None
+Rusizi,Loam,Tomato,Season A,2.16,High,Urea,40.0,Roma,1,Mancozeb
+Rwamagana,Loam,Tomato,Season C,2.76,Medium,DAP,65.0,Roma,1,Mancozeb
+Huye,Loam,Tomato,Season A,1.47,High,Urea,78.0,Roma,1,Mancozeb
+Rusizi,Loam,Tomato,Season A,0.42,High,NPK,40.0,Roma,0,None
+Huye,Loam,Tomato,Season C,3.79,High,DAP,68.0,Roma,0,None
+Rwamagana,Loam,Tomato,Season C,1.8,Medium,DAP,68.0,Roma,0,None
+Huye,Loam,Tomato,Season B,2.7,High,NPK,43.0,Roma,1,Mancozeb
+Kicukiro,Loam,Tomato,Season A,1.57,Medium,NPK,43.0,Roma,0,None
+Huye,Loam,Tomato,Season B,2.38,Medium,NPK,44.0,Roma,1,Mancozeb
+Ngoma,Loam,Tomato,Season A,1.74,Medium,NPK,41.0,Roma,0,None
+Kicukiro,Loam,Tomato,Season A,0.23,Medium,DAP,40.0,Roma,0,None
+Rusizi,Loam,Tomato,Season B,2.2,High,NPK,40.0,Roma,1,Mancozeb
+Ruhango,Loam,Tomato,Season C,0.14,Medium,None,0.0,Roma,0,None
+Rwamagana,Loam,Tomato,Season B,4.34,High,NPK,77.0,Roma,1,Mancozeb
+Karongi,Clay,Tomato,Season A,4.96,High,NPK,45.0,Assila,0,None
+Rusizi,Loam,Tomato,Season C,1.47,High,NPK,68.0,Roma,0,None
+Gatsibo,Sandy,Tomato,Season C,1.26,Medium,Urea,72.0,Assila,1,Mancozeb
+Rusizi,Loam,Tomato,Season C,2.28,High,DAP,46.0,Roma,0,None
+Ngoma,Loam,Tomato,Season B,1.4,Medium,NPK,40.0,Roma,1,Mancozeb
+Gasabo,Loam,Tomato,Season A,0.27,Medium,Urea,40.0,Roma,0,None
+Nyanza,Loam,Tomato,Season A,4.65,High,NPK,40.0,Roma,0,None
+Gasabo,Loam,Tomato,Season B,4.09,Medium,DAP,40.0,Roma,0,None
+Rusizi,Loam,Tomato,Season C,3.57,High,Urea,40.0,Roma,1,Mancozeb
+Karongi,Clay,Tomato,Season C,2.58,High,NPK,40.0,Assila,0,None
+Rusizi,Loam,Tomato,Season C,0.37,High,Urea,44.0,Roma,0,None
+Kicukiro,Loam,Tomato,Season B,2.82,Medium,Urea,40.0,Roma,0,None
+Rwamagana,Loam,Tomato,Season B,2.8,High,NPK,64.0,Roma,0,None
+Rusizi,Loam,Tomato,Season C,3.47,High,Urea,54.0,Roma,0,None
+Rwamagana,Loam,Tomato,Season C,3.0,High,NPK,53.0,Roma,0,None
+Ngoma,Loam,Tomato,Season B,4.29,Medium,Urea,47.0,Roma,0,None
+Ngoma,Loam,Tomato,Season C,3.76,Medium,Urea,49.0,Roma,0,None
+Rusizi,Loam,Tomato,Season A,1.11,High,NPK,40.0,Roma,0,None
+Rusizi,Loam,Tomato,Season A,2.79,High,DAP,44.0,Roma,0,None
+Kicukiro,Loam,Tomato,Season B,4.7,Medium,DAP,40.0,Roma,0,None
+Karongi,Clay,Tomato,Season A,1.36,High,DAP,40.0,Assila,0,None
+Ruhango,Loam,Tomato,Season C,4.74,Medium,Urea,40.0,Roma,0,None
+Nyanza,Loam,Tomato,Season B,0.73,Medium,Urea,40.0,Roma,0,None
+Nyarugenge,Loam,Tomato,Season B,3.39,Medium,DAP,60.0,Roma,1,Mancozeb
+Nyanza,Loam,Tomato,Season C,4.17,High,Urea,45.0,Roma,0,None
+Nyarugenge,Loam,Tomato,Season C,0.39,Medium,NPK,65.0,Roma,1,Mancozeb
+Ruhango,Loam,Tomato,Season B,4.58,High,NPK,60.0,Roma,0,None
+Muhanga,Loam,Tomato,Season A,2.03,Medium,DAP,56.0,Roma,1,Mancozeb
+Ruhango,Loam,Tomato,Season C,1.02,High,DAP,60.0,Roma,0,None
+Rwamagana,Loam,Tomato,Season A,1.94,Medium,NPK,40.0,Roma,0,None
+Huye,Loam,Tomato,Season C,1.97,High,Urea,50.0,Roma,0,None
+Nyanza,Loam,Tomato,Season C,1.59,High,NPK,48.0,Roma,0,None
+Gatsibo,Sandy,Tomato,Season A,1.41,Medium,DAP,40.0,Assila,0,None
+Kicukiro,Loam,Tomato,Season B,4.63,Medium,NPK,40.0,Roma,1,Mancozeb
+Gatsibo,Sandy,Tomato,Season B,3.42,Medium,Urea,54.0,Assila,1,Mancozeb
+Nyarugenge,Loam,Tomato,Season C,4.71,Medium,NPK,69.0,Roma,0,None
+Rusizi,Loam,Tomato,Season B,0.6,High,DAP,47.0,Roma,0,None
+Ruhango,Loam,Tomato,Season A,2.74,Medium,NPK,40.0,Roma,0,None
+Rusizi,Loam,Tomato,Season B,3.67,High,NPK,40.0,Roma,0,None
+Kamonyi,Loam,Tomato,Season B,4.03,High,NPK,40.0,Roma,0,None
+Nyarugenge,Loam,Tomato,Season C,0.79,Medium,NPK,47.0,Roma,0,None
+Rusizi,Loam,Tomato,Season A,3.13,Medium,DAP,40.0,Roma,0,None
+Kamonyi,Loam,Tomato,Season B,0.41,Medium,DAP,42.0,Roma,0,None
+Karongi,Clay,Tomato,Season A,3.72,High,NPK,62.0,Assila,0,None
+Kicukiro,Loam,Tomato,Season A,2.82,Medium,NPK,40.0,Roma,0,None
+Gisagara,Clay,Tomato,Season C,4.09,High,DAP,40.0,Assila,0,None
+Gasabo,Loam,Tomato,Season A,1.21,Medium,NPK,74.0,Roma,1,Mancozeb
+Rwamagana,Loam,Tomato,Season B,4.27,Medium,DAP,61.0,Roma,0,None
+Rusizi,Loam,Tomato,Season B,3.62,Medium,Urea,72.0,Roma,0,None
+Rwamagana,Loam,Tomato,Season C,4.67,Medium,NPK,42.0,Roma,0,None
+Rusizi,Loam,Tomato,Season C,3.3,High,Urea,40.0,Roma,1,Mancozeb
+Ngoma,Loam,Tomato,Season C,0.59,Medium,NPK,63.0,Roma,0,None
+Nyarugenge,Loam,Tomato,Season B,4.85,Medium,DAP,67.0,Roma,1,Mancozeb
+Kamonyi,Loam,Tomato,Season A,0.75,Medium,NPK,42.0,Roma,0,None
+Rwamagana,Loam,Tomato,Season B,3.89,Medium,NPK,40.0,Roma,0,None
+Nyanza,Loam,Tomato,Season B,1.55,High,None,0.0,Roma,0,None
+Ruhango,Loam,Tomato,Season A,2.09,High,NPK,40.0,Roma,0,None
+Ruhango,Loam,Tomato,Season A,0.93,Medium,DAP,63.0,Roma,0,None
+Ngoma,Loam,Tomato,Season C,0.24,Medium,NPK,43.0,Roma,0,None
+Rwamagana,Loam,Tomato,Season B,1.25,Medium,DAP,40.0,Roma,0,None
+Ngoma,Loam,Tomato,Season B,4.87,Medium,DAP,44.0,Roma,0,None
+Ngoma,Loam,Tomato,Season A,2.34,Medium,Urea,40.0,Roma,1,Mancozeb
+Rwamagana,Loam,Tomato,Season C,3.07,Medium,NPK,40.0,Roma,1,Mancozeb
+Nyarugenge,Loam,Tomato,Season B,4.7,Medium,DAP,43.0,Roma,0,None
+Ruhango,Loam,Tomato,Season B,2.89,Medium,Urea,46.0,Roma,0,None
+Rusizi,Loam,Tomato,Season A,4.55,High,NPK,67.0,Roma,0,None
+Nyanza,Loam,Tomato,Season A,0.82,Medium,NPK,40.0,Roma,0,None
+Rusizi,Loam,Tomato,Season C,2.94,High,DAP,73.0,Roma,1,Mancozeb
+Ruhango,Loam,Tomato,Season C,2.17,High,NPK,40.0,Roma,0,None
+Ruhango,Loam,Tomato,Season A,3.76,Medium,Urea,53.0,Roma,0,None
+Rwamagana,Loam,Tomato,Season B,0.75,Medium,NPK,66.0,Roma,1,Mancozeb
+Rwamagana,Loam,Tomato,Season A,0.64,Medium,DAP,59.0,Roma,0,None
+Kamonyi,Loam,Tomato,Season A,1.94,Medium,NPK,43.0,Roma,0,None
+Ruhango,Loam,Tomato,Season B,0.66,Medium,NPK,40.0,Roma,0,None
+Gatsibo,Sandy,Tomato,Season B,4.24,Medium,NPK,78.0,Assila,1,Mancozeb
+Nyanza,Loam,Tomato,Season C,3.97,Medium,None,0.0,Roma,0,None
+Gatsibo,Sandy,Tomato,Season B,2.54,Medium,Urea,40.0,Assila,0,None
+Rwamagana,Loam,Tomato,Season C,2.15,Medium,NPK,94.0,Roma,1,Mancozeb
+Karongi,Clay,Tomato,Season B,0.8,High,Urea,51.0,Assila,0,None
+Nyarugenge,Loam,Tomato,Season C,3.34,Medium,Urea,40.0,Roma,0,None
+Kamonyi,Loam,Tomato,Season A,3.78,Medium,Urea,40.0,Roma,0,None
+Ruhango,Loam,Tomato,Season B,1.4,High,DAP,50.0,Roma,0,None
+Ruhango,Loam,Tomato,Season A,3.47,Medium,NPK,62.0,Roma,0,None
+Gatsibo,Sandy,Tomato,Season A,0.61,Medium,DAP,52.0,Assila,0,None
+Rusizi,Loam,Tomato,Season B,3.26,High,Urea,44.0,Roma,1,Mancozeb
+Kamonyi,Loam,Tomato,Season B,1.01,High,NPK,56.0,Roma,0,None
+Kicukiro,Loam,Tomato,Season B,3.62,Medium,NPK,60.0,Roma,0,None
+Kamonyi,Loam,Tomato,Season C,2.65,Medium,NPK,41.0,Roma,0,None
+Nyanza,Loam,Tomato,Season B,4.84,Medium,DAP,40.0,Roma,0,None
+Ngoma,Loam,Tomato,Season A,0.11,Medium,DAP,69.0,Roma,0,None
+Rusizi,Loam,Tomato,Season A,3.0,High,Urea,75.0,Roma,0,None
+Rusizi,Loam,Tomato,Season A,3.64,High,DAP,63.0,Roma,0,None
+Rusizi,Loam,Tomato,Season B,1.09,Medium,DAP,48.0,Roma,0,None
+Ngoma,Loam,Tomato,Season C,4.28,Medium,NPK,40.0,Roma,1,Mancozeb
+Muhanga,Loam,Tomato,Season B,3.08,Medium,DAP,40.0,Roma,1,Mancozeb
+Rusizi,Loam,Tomato,Season B,2.64,Medium,NPK,77.0,Roma,0,None
+Rusizi,Loam,Tomato,Season B,1.35,High,NPK,101.0,Roma,0,None
+Ngoma,Loam,Tomato,Season A,4.49,Medium,Urea,40.0,Roma,0,None
+Nyarugenge,Loam,Tomato,Season A,0.9,Medium,Urea,40.0,Roma,0,None
+Kamonyi,Loam,Tomato,Season C,4.51,High,DAP,66.0,Roma,0,None
+Ruhango,Loam,Tomato,Season B,1.5,Medium,NPK,40.0,Roma,1,Mancozeb
+Rwamagana,Loam,Tomato,Season B,0.73,High,Urea,51.0,Roma,1,Mancozeb
+Rusizi,Loam,Tomato,Season B,2.32,High,NPK,50.0,Roma,0,None
+Huye,Loam,Tomato,Season B,2.46,Medium,NPK,40.0,Roma,0,None
+Rusizi,Loam,Tomato,Season A,4.26,High,Urea,40.0,Roma,0,None
+Ngoma,Loam,Tomato,Season C,2.72,Medium,NPK,40.0,Roma,0,None
+Kamonyi,Loam,Tomato,Season A,3.97,Medium,DAP,40.0,Roma,0,None
+Rusizi,Loam,Tomato,Season C,2.01,High,DAP,76.0,Roma,0,None
+Gasabo,Loam,Tomato,Season A,2.39,Medium,NPK,40.0,Roma,1,Mancozeb
+Gatsibo,Sandy,Tomato,Season C,2.5,Medium,NPK,44.0,Assila,0,None
+Nyanza,Loam,Tomato,Season A,3.84,Medium,Urea,40.0,Roma,0,None
+Ruhango,Loam,Tomato,Season B,2.9,High,NPK,78.0,Roma,0,None
+Rusizi,Loam,Tomato,Season B,0.52,High,NPK,40.0,Roma,0,None
+Rwamagana,Loam,Tomato,Season B,4.06,High,Urea,40.0,Roma,0,None
+Gatsibo,Sandy,Tomato,Season A,1.21,Medium,NPK,66.0,Assila,0,None
+Kamonyi,Loam,Tomato,Season C,3.8,Medium,Urea,40.0,Roma,0,None
+Rwamagana,Loam,Tomato,Season C,3.59,High,NPK,73.0,Roma,1,Mancozeb
+Rusizi,Loam,Tomato,Season C,2.95,High,Urea,46.0,Roma,1,Mancozeb
+Ruhango,Loam,Tomato,Season B,2.84,Medium,DAP,52.0,Roma,0,None
+Kamonyi,Loam,Tomato,Season C,4.9,High,NPK,44.0,Roma,0,None
+Rwamagana,Loam,Tomato,Season C,4.0,Medium,DAP,40.0,Roma,0,None
+Rusizi,Loam,Tomato,Season C,0.84,High,Urea,80.0,Roma,1,Mancozeb
+Ruhango,Loam,Tomato,Season A,1.63,High,DAP,40.0,Roma,0,None
+Rwamagana,Loam,Tomato,Season C,1.14,High,DAP,69.0,Roma,0,None
+Rwamagana,Loam,Tomato,Season C,3.96,Medium,NPK,73.0,Roma,0,None
+Huye,Loam,Tomato,Season B,4.51,High,NPK,40.0,Roma,0,None
+Kamonyi,Loam,Tomato,Season B,0.8,Medium,NPK,40.0,Roma,0,None
+Rwamagana,Loam,Tomato,Season A,1.19,Medium,NPK,44.0,Roma,0,None
+Nyarugenge,Loam,Tomato,Season B,0.93,Medium,NPK,40.0,Roma,0,None
+Rwamagana,Loam,Tomato,Season A,4.78,Medium,NPK,40.0,Roma,0,None
+Ngoma,Loam,Tomato,Season C,1.17,High,DAP,80.0,Roma,1,Mancozeb
+Nyarugenge,Loam,Tomato,Season B,1.14,Medium,None,0.0,Roma,0,None
+Kayonza,Sandy,Tomato,Season A,1.66,Medium,DAP,40.0,Assila,0,None
+Ngoma,Loam,Tomato,Season C,1.33,Medium,NPK,75.0,Roma,0,None
+Nyarugenge,Loam,Tomato,Season A,3.65,Medium,Urea,50.0,Roma,0,None
+Rusizi,Loam,Cabbage,Season A,2.18,High,DAP,40.0,Gloria,0,None
+Gakenke,Volcanic,Cabbage,Season C,4.16,Medium,Urea,42.0,Copenhagen,0,None
+Muhanga,Loam,Cabbage,Season B,0.83,Medium,DAP,40.0,Gloria,0,None
+Rubavu,Volcanic,Cabbage,Season C,1.43,High,DAP,40.0,Copenhagen,0,None
+Rubavu,Volcanic,Cabbage,Season A,2.79,High,Urea,53.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season A,3.3,Medium,Urea,56.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season C,1.66,High,Urea,40.0,Gloria,0,None
+Gakenke,Volcanic,Cabbage,Season A,3.68,Medium,Urea,40.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season C,0.49,High,Urea,40.0,Gloria,0,None
+Musanze,Volcanic,Cabbage,Season B,1.32,High,DAP,40.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season A,1.66,High,Urea,40.0,Gloria,0,None
+Rwamagana,Loam,Cabbage,Season B,2.92,Medium,Urea,40.0,Gloria,0,None
+Rubavu,Volcanic,Cabbage,Season B,0.47,Medium,DAP,40.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season C,1.0,Medium,Urea,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season C,4.11,High,Urea,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season A,2.46,Medium,Urea,57.0,Gloria,0,None
+Rubavu,Volcanic,Cabbage,Season A,0.79,High,Urea,44.0,Copenhagen,0,None
+Rubavu,Volcanic,Cabbage,Season A,3.97,High,DAP,40.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season B,4.32,Medium,Urea,40.0,Gloria,0,None
+Rwamagana,Loam,Cabbage,Season B,3.82,Medium,Urea,59.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season C,2.0,Medium,Urea,40.0,Gloria,0,None
+Ngoma,Loam,Cabbage,Season A,4.09,Medium,Urea,40.0,Gloria,0,None
+Musanze,Volcanic,Cabbage,Season B,1.36,High,Urea,42.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season A,4.41,High,NPK,42.0,Gloria,0,None
+Gakenke,Volcanic,Cabbage,Season B,1.76,Medium,DAP,40.0,Copenhagen,0,None
+Kamonyi,Loam,Cabbage,Season C,1.12,Medium,NPK,54.0,Gloria,0,None
+Rubavu,Volcanic,Cabbage,Season C,4.98,High,DAP,40.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season B,1.35,High,Urea,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season B,1.48,High,DAP,40.0,Gloria,0,None
+Rubavu,Volcanic,Cabbage,Season C,1.19,High,NPK,40.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season C,3.95,Medium,Urea,40.0,Gloria,0,None
+Gakenke,Volcanic,Cabbage,Season C,3.73,Medium,Urea,40.0,Copenhagen,0,None
+Kamonyi,Loam,Cabbage,Season C,0.35,Medium,Urea,78.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season C,1.34,High,Urea,58.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season A,3.83,High,Urea,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season C,4.28,High,Urea,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season B,1.39,Medium,Urea,43.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season B,4.55,High,DAP,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season B,3.01,Medium,Urea,55.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season A,0.16,Medium,DAP,40.0,Gloria,0,None
+Musanze,Volcanic,Cabbage,Season B,0.28,High,DAP,40.0,Copenhagen,0,None
+Rubavu,Volcanic,Cabbage,Season B,2.01,High,Urea,63.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season C,2.04,Medium,Urea,40.0,Gloria,0,None
+Rwamagana,Loam,Cabbage,Season A,2.22,Medium,DAP,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season B,0.7,Medium,Urea,57.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season C,2.38,High,Urea,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season C,0.95,High,Urea,47.0,Gloria,0,None
+Rubavu,Volcanic,Cabbage,Season C,1.35,High,Urea,40.0,Copenhagen,0,None
+Kamonyi,Loam,Cabbage,Season B,1.0,Medium,Urea,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season B,0.69,High,DAP,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season B,2.0,Medium,Urea,46.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season A,4.72,High,Urea,40.0,Gloria,0,None
+Rubavu,Volcanic,Cabbage,Season A,3.04,High,DAP,40.0,Copenhagen,0,None
+Muhanga,Loam,Cabbage,Season B,2.5,Medium,Urea,52.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season B,1.02,Medium,Urea,40.0,Gloria,0,None
+Gakenke,Volcanic,Cabbage,Season C,0.14,High,Urea,40.0,Copenhagen,0,None
+Kamonyi,Loam,Cabbage,Season C,0.77,Medium,NPK,40.0,Gloria,0,None
+Gakenke,Volcanic,Cabbage,Season A,4.97,Medium,Urea,40.0,Copenhagen,0,None
+Gakenke,Volcanic,Cabbage,Season A,2.21,High,Urea,40.0,Copenhagen,0,None
+Rubavu,Volcanic,Cabbage,Season C,4.82,High,None,0.0,Copenhagen,0,None
+Kamonyi,Loam,Cabbage,Season A,3.8,Medium,Urea,43.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season A,0.24,Medium,Urea,40.0,Gloria,0,None
+Rwamagana,Loam,Cabbage,Season C,4.9,Medium,Urea,40.0,Gloria,0,None
+Gakenke,Volcanic,Cabbage,Season B,0.89,Medium,Urea,40.0,Copenhagen,0,None
+Rubavu,Volcanic,Cabbage,Season C,3.66,High,Urea,40.0,Copenhagen,0,None
+Kamonyi,Loam,Cabbage,Season A,3.53,Medium,Urea,40.0,Gloria,0,None
+Gakenke,Volcanic,Cabbage,Season A,0.76,Medium,DAP,40.0,Copenhagen,0,None
+Muhanga,Loam,Cabbage,Season C,0.82,Medium,Urea,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season C,3.97,Medium,Urea,45.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season C,4.93,High,NPK,40.0,Gloria,0,None
+Rubavu,Volcanic,Cabbage,Season A,3.04,High,NPK,40.0,Copenhagen,0,None
+Muhanga,Loam,Cabbage,Season A,4.36,Medium,Urea,40.0,Gloria,0,None
+Rubavu,Volcanic,Cabbage,Season A,1.49,High,Urea,75.0,Copenhagen,0,None
+Gakenke,Volcanic,Cabbage,Season B,2.67,Medium,Urea,61.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season C,4.09,High,DAP,40.0,Gloria,0,None
+Gakenke,Volcanic,Cabbage,Season A,1.56,Medium,Urea,40.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season B,4.44,High,Urea,46.0,Gloria,0,None
+Musanze,Volcanic,Cabbage,Season C,1.72,High,Urea,72.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season A,4.01,Medium,Urea,40.0,Gloria,0,None
+Rulindo,Clay,Cabbage,Season B,4.53,Medium,Urea,44.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season C,1.68,Medium,DAP,42.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season C,2.64,Medium,DAP,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season B,4.42,High,Urea,46.0,Gloria,0,None
+Rubavu,Volcanic,Cabbage,Season C,1.22,High,DAP,40.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season A,4.55,High,Urea,40.0,Gloria,0,None
+Muhanga,Loam,Cabbage,Season C,3.39,Medium,DAP,40.0,Gloria,0,None
+Rwamagana,Loam,Cabbage,Season B,2.12,Medium,None,0.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season C,2.38,High,Urea,59.0,Gloria,0,None
+Gakenke,Volcanic,Cabbage,Season C,0.61,Medium,NPK,40.0,Copenhagen,0,None
+Rubavu,Volcanic,Cabbage,Season A,3.59,High,DAP,40.0,Copenhagen,0,None
+Rubavu,Volcanic,Cabbage,Season A,0.17,High,Urea,40.0,Copenhagen,0,None
+Gakenke,Volcanic,Cabbage,Season B,0.19,Medium,NPK,41.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season B,3.85,High,Urea,41.0,Gloria,0,None
+Rubavu,Volcanic,Cabbage,Season A,3.45,High,Urea,40.0,Copenhagen,0,None
+Rubavu,Volcanic,Cabbage,Season A,4.66,High,Urea,48.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season B,3.83,High,Urea,65.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season C,3.02,High,Urea,50.0,Gloria,0,None
+Gakenke,Volcanic,Cabbage,Season B,4.82,Medium,Urea,62.0,Copenhagen,0,None
+Gakenke,Volcanic,Cabbage,Season C,0.88,Medium,Urea,55.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season A,4.09,High,NPK,40.0,Gloria,0,None
+Muhanga,Loam,Cabbage,Season A,3.63,Medium,Urea,43.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season A,2.63,Medium,Urea,44.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season C,4.62,High,Urea,42.0,Gloria,0,None
+Gakenke,Volcanic,Cabbage,Season C,4.3,Medium,DAP,40.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season C,3.58,Medium,Urea,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season C,0.78,Medium,Urea,40.0,Gloria,0,None
+Gakenke,Volcanic,Cabbage,Season C,0.34,High,Urea,56.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season A,2.42,High,Urea,40.0,Gloria,0,None
+Rwamagana,Loam,Cabbage,Season A,3.82,Medium,NPK,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season A,3.71,High,NPK,49.0,Gloria,0,None
+Muhanga,Loam,Cabbage,Season A,4.68,Medium,NPK,40.0,Gloria,0,None
+Musanze,Volcanic,Cabbage,Season C,0.95,High,Urea,40.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season C,1.78,Medium,NPK,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season C,0.8,High,Urea,40.0,Gloria,0,None
+Rulindo,Clay,Cabbage,Season B,2.14,Medium,Urea,43.0,Copenhagen,0,None
+Rwamagana,Loam,Cabbage,Season A,0.29,Medium,Urea,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season A,0.4,Medium,Urea,40.0,Gloria,0,None
+Gakenke,Volcanic,Cabbage,Season C,3.0,Medium,Urea,48.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season B,3.29,Medium,None,0.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season A,0.44,High,None,0.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season B,1.62,High,Urea,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season B,1.0,High,None,0.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season C,3.14,Medium,Urea,41.0,Gloria,0,None
+Rwamagana,Loam,Cabbage,Season A,4.32,Medium,Urea,40.0,Gloria,0,None
+Rubavu,Volcanic,Cabbage,Season C,1.29,Medium,Urea,40.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season B,0.56,High,Urea,68.0,Gloria,0,None
+Rubavu,Volcanic,Cabbage,Season A,3.29,High,DAP,40.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season B,4.6,High,Urea,52.0,Gloria,0,None
+Gakenke,Volcanic,Cabbage,Season C,2.19,Medium,Urea,40.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season C,1.03,High,Urea,40.0,Gloria,0,None
+Rulindo,Clay,Cabbage,Season C,3.54,Medium,DAP,40.0,Copenhagen,0,None
+Kamonyi,Loam,Cabbage,Season C,4.86,Medium,Urea,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season A,3.6,Medium,Urea,48.0,Gloria,0,None
+Gakenke,Volcanic,Cabbage,Season A,4.59,Medium,Urea,49.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season C,2.07,Medium,Urea,52.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season A,1.88,High,DAP,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season C,1.87,Medium,Urea,61.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season A,4.88,High,DAP,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season A,1.19,Medium,Urea,49.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season C,4.66,Medium,Urea,73.0,Gloria,0,None
+Gakenke,Volcanic,Cabbage,Season C,3.46,Medium,Urea,52.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season B,1.1,Medium,Urea,50.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season C,1.76,High,DAP,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season C,4.49,Medium,None,0.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season A,3.29,Medium,Urea,40.0,Gloria,0,None
+Gakenke,Volcanic,Cabbage,Season B,3.04,Medium,Urea,40.0,Copenhagen,0,None
+Rubavu,Volcanic,Cabbage,Season A,0.3,High,NPK,50.0,Copenhagen,0,None
+Gakenke,Volcanic,Cabbage,Season B,1.08,Medium,Urea,70.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season B,2.04,High,DAP,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season A,1.37,Medium,Urea,58.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season C,4.8,High,Urea,40.0,Gloria,0,None
+Muhanga,Loam,Cabbage,Season A,3.44,Medium,DAP,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season C,1.49,Medium,Urea,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season B,3.33,High,Urea,68.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season A,0.48,High,NPK,40.0,Gloria,0,None
+Rubavu,Volcanic,Cabbage,Season B,1.03,High,Urea,71.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season A,4.32,High,Urea,51.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season A,2.81,Medium,Urea,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season A,2.05,Medium,NPK,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season B,2.56,High,DAP,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season C,3.29,High,DAP,40.0,Gloria,0,None
+Muhanga,Loam,Cabbage,Season C,1.09,Medium,Urea,40.0,Gloria,0,None
+Gakenke,Volcanic,Cabbage,Season A,4.59,High,Urea,42.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season B,4.76,High,Urea,40.0,Gloria,0,None
+Gakenke,Volcanic,Cabbage,Season A,2.55,Medium,NPK,40.0,Copenhagen,0,None
+Gakenke,Volcanic,Cabbage,Season C,4.91,High,Urea,40.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season A,4.57,Medium,Urea,52.0,Gloria,0,None
+Gakenke,Volcanic,Cabbage,Season A,3.5,Medium,Urea,41.0,Copenhagen,0,None
+Muhanga,Loam,Cabbage,Season A,1.4,Medium,Urea,40.0,Gloria,0,None
+Gakenke,Volcanic,Cabbage,Season A,2.91,Medium,Urea,49.0,Copenhagen,0,None
+Rubavu,Volcanic,Cabbage,Season C,0.19,High,Urea,40.0,Copenhagen,0,None
+Rwamagana,Loam,Cabbage,Season B,0.83,Medium,DAP,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season B,2.92,Medium,Urea,65.0,Gloria,0,None
+Rwamagana,Loam,Cabbage,Season A,1.82,Medium,Urea,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season C,2.75,Medium,Urea,48.0,Gloria,0,None
+Gakenke,Volcanic,Cabbage,Season B,1.81,Medium,Urea,48.0,Copenhagen,0,None
+Rubavu,Volcanic,Cabbage,Season C,0.9,High,NPK,40.0,Copenhagen,0,None
+Muhanga,Loam,Cabbage,Season B,0.42,Medium,Urea,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season A,2.5,Medium,Urea,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season A,4.09,Medium,None,0.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season B,1.03,Medium,Urea,40.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season A,2.91,High,Urea,47.0,Gloria,0,None
+Gakenke,Volcanic,Cabbage,Season B,3.01,High,Urea,68.0,Copenhagen,0,None
+Gakenke,Volcanic,Cabbage,Season A,2.1,Medium,Urea,41.0,Copenhagen,0,None
+Gakenke,Volcanic,Cabbage,Season B,0.17,High,DAP,40.0,Copenhagen,0,None
+Gakenke,Volcanic,Cabbage,Season A,0.23,High,Urea,49.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season A,2.8,Medium,Urea,40.0,Gloria,0,None
+Gakenke,Volcanic,Cabbage,Season B,0.46,High,Urea,53.0,Copenhagen,0,None
+Gakenke,Volcanic,Cabbage,Season B,0.59,Medium,Urea,40.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season A,0.64,Medium,DAP,40.0,Gloria,0,None
+Kamonyi,Loam,Cabbage,Season A,4.57,Medium,Urea,47.0,Gloria,0,None
+Musanze,Volcanic,Cabbage,Season B,3.43,High,None,0.0,Copenhagen,0,None
+Rubavu,Volcanic,Cabbage,Season A,1.98,Medium,Urea,59.0,Copenhagen,0,None
+Gakenke,Volcanic,Cabbage,Season A,2.79,Medium,NPK,40.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season C,1.2,High,Urea,56.0,Gloria,0,None
+Rubavu,Volcanic,Cabbage,Season A,2.85,High,Urea,71.0,Copenhagen,0,None
+Rubavu,Volcanic,Cabbage,Season A,4.13,High,Urea,43.0,Copenhagen,0,None
+Rusizi,Loam,Cabbage,Season A,0.82,Medium,DAP,48.0,Gloria,0,None
+Rusizi,Loam,Cabbage,Season C,3.88,High,Urea,51.0,Gloria,0,None
+Gakenke,Volcanic,Cabbage,Season B,4.47,High,DAP,40.0,Copenhagen,0,None
+Nyamagabe,Clay,Tea,Season C,2.42,High,Urea,98.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,1.57,High,Urea,103.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season C,4.01,High,Urea,94.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season A,0.98,High,Urea,132.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season A,0.1,High,Urea,117.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season A,0.69,High,Urea,92.0,Clone 31,1,None
+Nyabihu,Volcanic,Tea,Season B,1.02,High,Urea,98.0,Assam,1,None
+Nyamasheke,Clay,Tea,Season C,4.85,High,Urea,131.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season B,1.02,High,Urea,123.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season A,2.92,High,Urea,132.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season B,2.75,High,Urea,90.0,Clone 31,1,None
+Nyamagabe,Clay,Tea,Season A,2.16,High,Urea,92.0,Clone 31,0,None
+Nyabihu,Volcanic,Tea,Season B,3.62,High,Urea,109.0,Assam,1,None
+Nyamagabe,Clay,Tea,Season A,2.23,High,Urea,143.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season A,3.7,High,Urea,100.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season B,3.94,High,Urea,110.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season B,0.18,High,Urea,126.0,Clone 31,1,None
+Nyabihu,Volcanic,Tea,Season B,4.1,High,Urea,111.0,Assam,0,None
+Nyamasheke,Clay,Tea,Season C,3.05,High,Urea,88.0,Clone 31,0,None
+Nyabihu,Volcanic,Tea,Season B,4.7,High,Urea,108.0,Assam,0,None
+Nyabihu,Volcanic,Tea,Season A,1.82,High,Urea,129.0,Assam,0,None
+Nyamasheke,Clay,Tea,Season A,0.96,High,Urea,110.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season C,1.92,High,Urea,101.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,0.75,High,Urea,110.0,Clone 31,1,None
+Nyabihu,Volcanic,Tea,Season C,3.48,High,Urea,113.0,Assam,0,None
+Nyamagabe,Clay,Tea,Season A,2.52,High,Urea,102.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season B,2.13,High,Urea,86.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season B,1.32,High,Urea,133.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season A,1.61,High,Urea,114.0,Clone 31,0,None
+Nyamagabe,Clay,Tea,Season B,0.4,High,Urea,140.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,1.81,High,Urea,121.0,Clone 31,1,None
+Musanze,Volcanic,Tea,Season B,1.2,High,Urea,90.0,Assam,1,None
+Nyamasheke,Clay,Tea,Season B,3.22,High,Urea,107.0,Clone 31,1,None
+Nyamagabe,Clay,Tea,Season A,4.87,High,Urea,117.0,Clone 31,0,None
+Nyamagabe,Clay,Tea,Season A,4.64,High,Urea,98.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season C,2.11,High,Urea,122.0,Clone 31,0,None
+Nyamagabe,Clay,Tea,Season B,4.18,High,Urea,130.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,3.37,High,Urea,121.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season C,0.18,High,Urea,115.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season A,3.59,High,Urea,103.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season A,1.73,High,Urea,104.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season A,4.36,High,Urea,135.0,Clone 31,0,None
+Nyabihu,Volcanic,Tea,Season A,0.72,High,Urea,84.0,Assam,1,None
+Nyamasheke,Clay,Tea,Season C,3.4,High,Urea,104.0,Clone 31,1,None
+Nyabihu,Volcanic,Tea,Season B,4.39,High,Urea,103.0,Assam,1,None
+Nyamasheke,Clay,Tea,Season B,4.16,High,Urea,91.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season C,1.36,High,Urea,97.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season C,4.9,High,Urea,124.0,Clone 31,1,None
+Nyamagabe,Clay,Tea,Season B,2.85,High,Urea,89.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,1.24,High,Urea,129.0,Clone 31,1,None
+Nyamagabe,Clay,Tea,Season A,0.19,High,Urea,102.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season B,2.5,High,Urea,107.0,Clone 31,1,None
+Nyabihu,Volcanic,Tea,Season C,0.54,High,Urea,89.0,Assam,0,None
+Burera,Volcanic,Tea,Season A,3.12,High,Urea,129.0,Assam,0,None
+Nyamasheke,Clay,Tea,Season A,3.65,High,Urea,98.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,0.82,High,Urea,98.0,Clone 31,1,None
+Nyabihu,Volcanic,Tea,Season B,4.08,High,Urea,88.0,Assam,1,None
+Nyamasheke,Clay,Tea,Season B,2.34,High,Urea,127.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season B,2.08,High,Urea,94.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season B,0.35,High,Urea,101.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season C,0.33,High,Urea,130.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,2.01,High,Urea,99.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season B,2.87,High,Urea,81.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,2.49,High,Urea,100.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season A,2.11,High,Urea,123.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,2.64,High,Urea,128.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season A,3.03,High,Urea,128.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season A,0.11,High,Urea,88.0,Clone 31,0,None
+Nyabihu,Volcanic,Tea,Season B,1.67,High,Urea,107.0,Assam,1,None
+Nyamasheke,Clay,Tea,Season C,1.1,High,Urea,92.0,Clone 31,0,None
+Nyabihu,Volcanic,Tea,Season B,1.81,High,Urea,108.0,Assam,0,None
+Rutsiro,Clay,Tea,Season A,4.88,High,Urea,108.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season B,4.2,High,Urea,76.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,4.05,High,Urea,90.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season B,2.22,High,Urea,109.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,2.26,High,Urea,108.0,Clone 31,0,None
+Nyabihu,Volcanic,Tea,Season A,3.79,High,Urea,96.0,Assam,0,None
+Nyamasheke,Clay,Tea,Season C,2.61,High,Urea,123.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,4.29,High,Urea,80.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,1.57,High,Urea,118.0,Clone 31,1,None
+Nyamagabe,Clay,Tea,Season B,4.75,High,Urea,111.0,Clone 31,0,None
+Nyabihu,Volcanic,Tea,Season A,0.57,High,Urea,100.0,Assam,0,None
+Nyabihu,Volcanic,Tea,Season C,2.75,High,Urea,91.0,Assam,1,None
+Nyamasheke,Clay,Tea,Season C,1.13,High,Urea,101.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,1.86,High,Urea,111.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season B,2.55,High,Urea,102.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season A,4.12,High,Urea,98.0,Clone 31,1,None
+Nyabihu,Volcanic,Tea,Season C,2.58,High,Urea,98.0,Assam,1,None
+Nyamasheke,Clay,Tea,Season C,4.01,High,Urea,87.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,0.24,High,Urea,125.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season B,3.72,High,Urea,95.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,4.31,High,Urea,90.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,3.86,High,Urea,97.0,Clone 31,0,None
+Nyamagabe,Clay,Tea,Season C,1.93,High,Urea,74.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season C,1.2,High,Urea,117.0,Clone 31,1,None
+Musanze,Volcanic,Tea,Season C,2.56,High,Urea,98.0,Assam,1,None
+Nyamasheke,Clay,Tea,Season C,2.2,High,Urea,127.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season B,0.99,High,Urea,114.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season A,4.47,High,Urea,83.0,Clone 31,1,None
+Nyabihu,Volcanic,Tea,Season B,1.1,High,Urea,87.0,Assam,0,None
+Nyamasheke,Clay,Tea,Season A,3.42,High,Urea,97.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season A,3.3,High,Urea,84.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,3.62,High,Urea,113.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season B,0.28,High,Urea,133.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season B,4.8,High,Urea,112.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,4.94,High,Urea,135.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season A,1.92,High,Urea,115.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,2.74,High,Urea,98.0,Clone 31,1,None
+Nyamagabe,Clay,Tea,Season C,2.26,High,Urea,90.0,Clone 31,1,None
+Nyabihu,Volcanic,Tea,Season C,4.81,High,Urea,119.0,Assam,1,None
+Nyamasheke,Clay,Tea,Season A,0.28,High,Urea,127.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,1.69,High,Urea,132.0,Clone 31,0,None
+Nyabihu,Volcanic,Tea,Season C,4.73,High,Urea,110.0,Assam,1,None
+Nyamasheke,Clay,Tea,Season B,0.84,High,Urea,111.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,4.24,High,Urea,113.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season C,3.88,High,Urea,106.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,0.37,High,Urea,78.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,4.92,High,Urea,125.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season A,0.21,High,Urea,113.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season C,4.77,High,Urea,73.0,Clone 31,1,None
+Nyamagabe,Clay,Tea,Season B,0.47,High,Urea,108.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,3.87,High,Urea,84.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,4.76,High,Urea,124.0,Clone 31,1,None
+Nyabihu,Volcanic,Tea,Season C,3.83,High,Urea,101.0,Assam,1,None
+Nyamagabe,Clay,Tea,Season B,1.74,High,Urea,80.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season C,3.4,High,Urea,120.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season A,1.01,High,Urea,106.0,Clone 31,1,None
+Nyamagabe,Clay,Tea,Season C,1.11,High,Urea,100.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season A,4.63,High,Urea,76.0,Clone 31,1,None
+Nyabihu,Volcanic,Tea,Season B,1.89,High,Urea,122.0,Assam,1,None
+Nyabihu,Volcanic,Tea,Season C,4.06,High,Urea,133.0,Assam,1,None
+Nyamagabe,Clay,Tea,Season C,3.83,High,Urea,79.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season A,4.92,High,Urea,77.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season C,0.36,High,Urea,97.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season A,4.5,High,Urea,83.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season B,1.38,High,Urea,81.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season A,0.49,High,Urea,132.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,2.82,High,Urea,88.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season A,1.2,High,Urea,139.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,2.77,High,Urea,95.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season A,4.85,High,Urea,110.0,Clone 31,0,None
+Nyamagabe,Clay,Tea,Season A,0.75,High,Urea,98.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season B,0.59,High,Urea,76.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season A,1.0,High,Urea,123.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season A,0.3,High,Urea,99.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season A,2.51,High,Urea,98.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season B,4.5,High,Urea,115.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season C,4.31,High,Urea,120.0,Clone 31,1,None
+Nyabihu,Volcanic,Tea,Season B,0.94,High,Urea,110.0,Assam,1,None
+Nyamagabe,Clay,Tea,Season C,3.31,High,Urea,99.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season A,4.04,High,Urea,94.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,4.2,High,Urea,98.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season B,2.06,High,Urea,114.0,Clone 31,1,None
+Nyamagabe,Clay,Tea,Season C,0.92,High,Urea,110.0,Clone 31,0,None
+Nyabihu,Volcanic,Tea,Season A,0.93,High,Urea,114.0,Assam,1,None
+Nyamasheke,Clay,Tea,Season C,4.32,High,Urea,105.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season B,3.05,High,Urea,116.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season B,3.87,High,Urea,98.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season B,0.4,High,Urea,92.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season B,0.3,High,Urea,116.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season A,4.27,High,Urea,117.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season A,2.97,High,Urea,100.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season A,3.39,High,Urea,130.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season B,2.77,High,Urea,86.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,2.67,High,Urea,126.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,0.78,High,Urea,108.0,Clone 31,0,None
+Nyabihu,Volcanic,Tea,Season A,0.49,High,Urea,122.0,Assam,1,None
+Nyamasheke,Clay,Tea,Season B,0.34,High,Urea,104.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season C,0.46,High,Urea,88.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season C,4.57,High,Urea,128.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season A,4.19,High,Urea,103.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season A,4.36,High,Urea,119.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season B,0.45,High,Urea,120.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season A,3.42,High,Urea,105.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,1.72,High,Urea,109.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season A,2.67,High,Urea,92.0,Clone 31,0,None
+Nyamagabe,Clay,Tea,Season A,4.44,High,Urea,103.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,4.95,High,Urea,111.0,Clone 31,1,None
+Nyamagabe,Clay,Tea,Season A,3.81,High,Urea,90.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season B,1.95,High,Urea,101.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season A,0.85,High,Urea,132.0,Clone 31,1,None
+Nyamagabe,Clay,Tea,Season A,3.95,High,Urea,88.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season A,1.62,High,Urea,126.0,Clone 31,0,None
+Nyamasheke,Clay,Tea,Season B,2.4,High,Urea,89.0,Clone 31,1,None
+Nyamagabe,Clay,Tea,Season A,2.95,High,Urea,115.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,2.32,High,Urea,108.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,0.8,High,Urea,103.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season A,3.23,High,Urea,98.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season A,1.27,High,Urea,105.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season A,4.61,High,Urea,84.0,Clone 31,1,None
+Nyabihu,Volcanic,Tea,Season C,1.0,High,Urea,102.0,Assam,1,None
+Nyamagabe,Clay,Tea,Season B,1.74,High,Urea,102.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season B,3.8,High,Urea,108.0,Clone 31,0,None
+Nyabihu,Volcanic,Tea,Season C,1.61,High,Urea,131.0,Assam,0,None
+Nyamasheke,Clay,Tea,Season A,3.32,High,Urea,104.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season B,2.09,High,Urea,108.0,Clone 31,1,None
+Nyamasheke,Clay,Tea,Season C,3.33,High,Urea,112.0,Clone 31,0,None
+Nyamagabe,Clay,Tea,Season A,4.26,High,Urea,87.0,Clone 31,1,None
+Burera,Volcanic,Tea,Season B,4.16,High,Urea,120.0,Assam,0,None
+Nyamasheke,Clay,Tea,Season B,1.02,High,Urea,132.0,Clone 31,0,None

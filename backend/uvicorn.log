@@ -1,0 +1,219 @@
+INFO:     Started server process [18972]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     192.168.1.2:40666 - "POST /api/v1/auth/register HTTP/1.1" 200 OK
+INFO:     192.168.1.2:55092 - "GET /api/v1/dealer/orders HTTP/1.1" 200 OK
+INFO:     192.168.1.2:55092 - "GET /api/v1/dealer/stock HTTP/1.1" 200 OK
+INFO:     192.168.1.2:38920 - "POST /api/v1/auth/register HTTP/1.1" 200 OK
+INFO:     192.168.1.2:38920 - "GET /api/v1/officer/farmers HTTP/1.1" 200 OK
+INFO:     192.168.1.2:36100 - "POST /api/v1/auth/login HTTP/1.1" 200 OK
+INFO:     192.168.1.2:36100 - "GET /api/v1/officer/farmers HTTP/1.1" 200 OK
+INFO:     192.168.1.2:39704 - "POST /api/v1/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53268 - "OPTIONS /api/v1/admin/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53268 - "POST /api/v1/admin/users HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:53269 - "POST /api/v1/admin/users HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1970, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 924, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.IntegrityError: UNIQUE constraint failed: users.email
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\uvicorn\protocols\http\h11_impl.py", line 408, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\uvicorn\middleware\proxy_headers.py", line 69, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\starlette\applications.py", line 123, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\starlette\middleware\cors.py", line 91, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\starlette\middleware\cors.py", line 146, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\starlette\middleware\exceptions.py", line 62, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\starlette\routing.py", line 758, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\starlette\routing.py", line 778, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\starlette\routing.py", line 299, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\starlette\routing.py", line 79, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\starlette\routing.py", line 74, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\fastapi\routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\fastapi\routing.py", line 193, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\starlette\concurrency.py", line 42, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\anyio\to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2518, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1002, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\app\routers\admin.py", line 71, in create_staff_user
+    db.commit()
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1972, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1257, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1232, in _prepare_impl
+    self.session.flush()
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4296, in flush
+    self._flush(objects)
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4431, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4392, in _flush
+    flush_context.execute()
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1421, in execute
+    return meth(
+           ^^^^^
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 514, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1643, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1849, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1989, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2356, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1970, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\HP\Desktop\my project\agrismart\backend\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 924, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.IntegrityError: (sqlite3.IntegrityError) UNIQUE constraint failed: users.email
+[SQL: INSERT INTO users (phone, email, hashed_pin, role, language, created_at, is_active) VALUES (?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('+250787058142', 'tumukundejoyce101@gmail.com', '87405ff068085820366e76792e8e7ac7b87a31d5f487754c06d62c998f975b94', 'admin', 'en', '2026-06-08 09:45:08.190986', 1)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+INFO:     127.0.0.1:53297 - "OPTIONS /api/v1/admin/users/1780911908196 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53297 - "PUT /api/v1/admin/users/1780911908196 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53302 - "PUT /api/v1/admin/users/1780911908196 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53302 - "PUT /api/v1/admin/users/1780911908196 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53317 - "OPTIONS /api/v1/admin/users/7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53317 - "PUT /api/v1/admin/users/7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53317 - "OPTIONS /api/v1/admin/analytics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53317 - "GET /api/v1/admin/analytics HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:53317 - "GET /api/v1/admin/users HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:53317 - "OPTIONS /api/v1/admin/flagged-issues HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53317 - "GET /api/v1/admin/flagged-issues HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:53317 - "OPTIONS /api/v1/admin/farmers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53317 - "GET /api/v1/admin/farmers HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:53317 - "OPTIONS /api/v1/admin/recommendations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53317 - "GET /api/v1/admin/recommendations HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:53317 - "OPTIONS /api/v1/admin/districts/assignments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53317 - "GET /api/v1/admin/districts/assignments HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:53353 - "OPTIONS /api/v1/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53353 - "POST /api/v1/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:53356 - "POST /api/v1/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53356 - "GET /api/v1/admin/analytics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53356 - "GET /api/v1/admin/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53356 - "GET /api/v1/admin/flagged-issues HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53356 - "GET /api/v1/admin/farmers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53356 - "GET /api/v1/admin/recommendations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53356 - "GET /api/v1/admin/districts/assignments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54692 - "OPTIONS /api/v1/farmers/profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54692 - "GET /api/v1/farmers/profile HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:54692 - "OPTIONS /api/v1/auth/refresh-token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54692 - "POST /api/v1/auth/refresh-token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54692 - "GET /api/v1/farmers/profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54692 - "OPTIONS /api/v1/weather?location=Musanze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54694 - "OPTIONS /api/v1/farmers/recommendations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54694 - "GET /api/v1/farmers/recommendations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54692 - "GET /api/v1/weather?location=Musanze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54697 - "GET /api/v1/farmers/profile HTTP/1.1" 200 OK
+INFO:     192.168.1.2:42596 - "PUT /api/v1/auth/change-pin HTTP/1.1" 401 Unauthorized
+INFO:     192.168.1.2:42596 - "POST /api/v1/auth/refresh-token HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:54879 - "OPTIONS /api/v1/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54879 - "POST /api/v1/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:54880 - "POST /api/v1/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     192.168.1.2:37200 - "POST /api/v1/auth/login HTTP/1.1" 200 OK
+INFO:     192.168.1.2:37200 - "GET /api/v1/farmers/profile HTTP/1.1" 200 OK
+INFO:     192.168.1.2:37204 - "GET /api/v1/farmers/recommendations HTTP/1.1" 200 OK
+INFO:     192.168.1.2:37200 - "GET /api/v1/weather?location=Musanze HTTP/1.1" 200 OK
+INFO:     192.168.1.2:47794 - "GET /api/v1/farmers/profile HTTP/1.1" 200 OK
+INFO:     192.168.1.2:47940 - "POST /api/v1/recommend HTTP/1.1" 200 OK
+INFO:     192.168.1.2:56138 - "POST /api/v1/recommend HTTP/1.1" 200 OK
+INFO:     192.168.1.2:37874 - "GET /api/v1/market/dealers HTTP/1.1" 200 OK
+INFO:     192.168.1.2:46560 - "POST /api/v1/market/order/split HTTP/1.1" 200 OK
+INFO:     192.168.1.2:46560 - "GET /api/v1/market/orders HTTP/1.1" 200 OK
+INFO:     192.168.1.2:37418 - "POST /api/v1/market/orders/3/receive HTTP/1.1" 200 OK
+INFO:     192.168.1.2:37418 - "GET /api/v1/market/orders HTTP/1.1" 200 OK
+INFO:     192.168.1.2:59734 - "POST /api/v1/market/orders/2/receive HTTP/1.1" 200 OK
+INFO:     192.168.1.2:59734 - "GET /api/v1/market/orders HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55012 - "POST /api/v1/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:55013 - "POST /api/v1/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55013 - "OPTIONS /api/v1/admin/analytics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55013 - "GET /api/v1/admin/analytics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55013 - "OPTIONS /api/v1/admin/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55013 - "GET /api/v1/admin/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55013 - "OPTIONS /api/v1/admin/flagged-issues HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55013 - "GET /api/v1/admin/flagged-issues HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55013 - "OPTIONS /api/v1/admin/farmers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55013 - "GET /api/v1/admin/farmers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55013 - "OPTIONS /api/v1/admin/recommendations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55013 - "GET /api/v1/admin/recommendations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55013 - "OPTIONS /api/v1/admin/districts/assignments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55013 - "GET /api/v1/admin/districts/assignments HTTP/1.1" 200 OK
+INFO:     192.168.1.2:45810 - "POST /api/v1/auth/register HTTP/1.1" 200 OK
+INFO:     192.168.1.2:54868 - "PUT /api/v1/dealer/profile HTTP/1.1" 200 OK
+INFO:     192.168.1.2:54868 - "GET /api/v1/dealer/orders HTTP/1.1" 200 OK
+INFO:     172.20.10.2:46044 - "POST /api/v1/auth/register HTTP/1.1" 422 Unprocessable Entity
+INFO:     172.20.10.2:40758 - "POST /api/v1/auth/register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55571 - "OPTIONS /api/v1/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55571 - "POST /api/v1/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56235 - "OPTIONS /api/v1/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56235 - "POST /api/v1/auth/login HTTP/1.1" 401 Unauthorized

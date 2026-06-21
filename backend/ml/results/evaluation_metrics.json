@@ -1,0 +1,32 @@
+{
+    "fertilizer_type": {
+        "accuracy": 0.7325,
+        "precision": 0.6714,
+        "recall": 0.7325,
+        "f1_score": 0.6958
+    },
+    "fertilizer_qty_kg_ha": {
+        "accuracy": 0.4975,
+        "precision": 0.4102,
+        "recall": 0.4975,
+        "f1_score": 0.4418
+    },
+    "seed_variety": {
+        "accuracy": 0.9975,
+        "precision": 0.9976,
+        "recall": 0.9975,
+        "f1_score": 0.9975
+    },
+    "pesticide_needed": {
+        "accuracy": 0.845,
+        "precision": 0.8344,
+        "recall": 0.845,
+        "f1_score": 0.8361
+    },
+    "pesticide_type": {
+        "accuracy": 0.8925,
+        "precision": 0.8754,
+        "recall": 0.8925,
+        "f1_score": 0.8786
+    }
+}
